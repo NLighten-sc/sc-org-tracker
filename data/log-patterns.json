@@ -1,5 +1,5 @@
 {
-  "data_version": "4.10.2-r24",
+  "data_version": "4.10.2-r26",
   "patch_version": "4.10.2",
   "_comment": "Verified against real Game.log files (patches 3.21-4.10.2). Named groups are read by the parser. 'toggle' links a pattern to a Settings > Log Reader switch.",
   "patterns": {
@@ -60,10 +60,23 @@
       "toggle": "ship",
       "regex": "releasing control token for '(?<code>[A-Za-z0-9_]+?)_\\d+'"
     },
+    "player_login": {
+      "toggle": "ship",
+      "regex": "<AccountLoginCharacterStatus_Character> Character: .*?geid (?<geid>\\d+) - accountId"
+    },
+    "ship_destroyed": {
+      "toggle": "ship",
+      "regex": "<Vehicle Destroyed> Vehicle '[^']*' \\[(?<eid>\\d+)\\] class '(?<code>[A-Za-z0-9_]+)' \\(owner player \\[(?<owner>\\d+)\\], driver \\[(?<driver>\\d+)\\]\\) destroyed: reason \\[(?<reason>[^\\]]*)\\] level \\[(?<from>\\d)\\] -> \\[(?<to>\\d)\\]"
+    },
     "ship_route": {
       "toggle": "ship",
       "_comment": "Quantum routing names the ship you are flying; the screen scanner reads live while it is a mining vehicle. 'Server Rerouted' and 'Quantum Drive Arrived' lines also name party members' ships (Cutter, Prospector, Corsair in a group mining run 2026-11-09), so they are skipped",
       "regex": "<(?!Local Route Guard - Server Rerouted|Quantum Drive Arrived)[^>]*> \\[ItemNavigation\\]\\[CL\\]\\[\\d+\\] \\| NOT AUTH \\| (?<code>[A-Za-z][A-Za-z0-9_]*?)_\\d+\\["
+    },
+    "ship_delivered": {
+      "toggle": "ship",
+      "_comment": "A ship brought to your hangar or pad from the ship terminal (claim or retrieval; 4.10.3, 2026-12-09). The Wallet pairs a balance drop with it as a ship claim fee; the fee depends on the ship and its parts. The line goes on with the landing area, which holds the player name, so only the id is read",
+      "regex": "<CEntityComponentShipListProvider::SetVehicleSpawningInformations> SetVehicleSpawningInformations - VehicleEntityId: \\[(?<id>\\d+)\\]"
     },
     "gear_attached": {
       "toggle": "gear",
