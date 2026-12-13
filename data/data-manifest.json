@@ -98,6 +98,10 @@
     "ship-components.json": {
       "version": "4.10.3-r5",
       "url": "ship-components.json"
+    },
+    "race-destinations.json": {
+      "version": "4.10.3-r1",
+      "url": "race-destinations.json"
     }
   }
 }
