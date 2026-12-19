@@ -69770,5 +69770,2592 @@
         "q1000_modifier": 1.05
       }
     ]
+  },
+  {
+    "id": "salvo-frag-pistol-magazine-8-cap",
+    "name": "Salvo Frag Pistol Magazine (8 cap)",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "hephaestanite",
+        "quantity": 0.01,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "torite",
+        "quantity": 0.01,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "model-k2-rifle-battery-40-cap",
+    "name": "Model-K2 Rifle Battery (40 cap)",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "hephaestanite",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "quartz",
+        "quantity": 0.02,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "verdict-lmg-battery-75-cap",
+    "name": "Verdict LMG Battery (75 cap)",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "hephaestanite",
+        "quantity": 0.03,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "quartz",
+        "quantity": 0.03,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "hellion-pistol-plasma-round",
+    "name": "Hellion Pistol Plasma Round",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "hephaestanite",
+        "quantity": 0.01,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.01,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "venture-arms-rust-society",
+    "name": "Venture Arms \"Rust Society\"",
+    "category": "armour",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "taranite",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "aslarite",
+        "quantity": 0.02,
+        "unit": "SCU"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "SEGMENT PANELING",
+        "item_id": "taranite",
+        "stat": "Damage Mitigation",
+        "q0_modifier": 0.85,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.15
+      },
+      {
+        "slot_id": "INSULATIVE LINER",
+        "item_id": "aslarite",
+        "stat": "Max Temp",
+        "q0_modifier": 0.8,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.2
+      }
+    ]
+  },
+  {
+    "id": "venture-core-rust-society",
+    "name": "Venture Core \"Rust Society\"",
+    "category": "armour",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "taranite",
+        "quantity": 0.04,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "aslarite",
+        "quantity": 0.02,
+        "unit": "SCU"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "SEGMENT PANELING",
+        "item_id": "taranite",
+        "stat": "Damage Mitigation",
+        "q0_modifier": 0.85,
+        "q500_modifier": 0.85,
+        "q1000_modifier": 1.15
+      },
+      {
+        "slot_id": "INSULATIVE LINER",
+        "item_id": "aslarite",
+        "stat": "Max Temp",
+        "q0_modifier": 0.8,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.2
+      }
+    ]
+  },
+  {
+    "id": "venture-helmet-rust-society",
+    "name": "Venture Helmet \"Rust Society\"",
+    "category": "armour",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "taranite",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "aslarite",
+        "quantity": 0.01,
+        "unit": "SCU"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "SEGMENT PANELING",
+        "item_id": "taranite",
+        "stat": "Damage Mitigation",
+        "q0_modifier": 0.85,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.15
+      },
+      {
+        "slot_id": "INSULATIVE LINER",
+        "item_id": "aslarite",
+        "stat": "Max Temp",
+        "q0_modifier": 0.8,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.2
+      }
+    ]
+  },
+  {
+    "id": "venture-legs-rust-society",
+    "name": "Venture Legs \"Rust Society\"",
+    "category": "armour",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "taranite",
+        "quantity": 0.03,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "aslarite",
+        "quantity": 0.02,
+        "unit": "SCU"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "SEGMENT PANELING",
+        "item_id": "taranite",
+        "stat": "Damage Mitigation",
+        "q0_modifier": 0.8,
+        "q500_modifier": 0.975,
+        "q1000_modifier": 1.15
+      },
+      {
+        "slot_id": "INSULATIVE LINER",
+        "item_id": "aslarite",
+        "stat": "Max Temp",
+        "q0_modifier": 0.8,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.2
+      }
+    ]
+  },
+  {
+    "id": "venture-undersuit-rust-society",
+    "name": "Venture Undersuit \"Rust Society\"",
+    "category": "armour",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "silicon",
+        "quantity": 0.06,
+        "unit": "SCU"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "SUIT UNDERLAY",
+        "item_id": "silicon",
+        "stat": "Max Temp",
+        "q0_modifier": 0.8,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.2
+      }
+    ]
+  },
+  {
+    "id": "sion-compensator1",
+    "name": "Sion Compensator1",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "iron",
+        "quantity": 0.037,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "tungsten",
+        "quantity": 0.012,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "sion-compensator2",
+    "name": "Sion Compensator2",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "iron",
+        "quantity": 0.056,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "tungsten",
+        "quantity": 0.018,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "sion-compensator3",
+    "name": "Sion Compensator3",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "iron",
+        "quantity": 0.065,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "tungsten",
+        "quantity": 0.02,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "veil-flash-hider1",
+    "name": "Veil Flash Hider1",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "iron",
+        "quantity": 0.025,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "tungsten",
+        "quantity": 0.0078,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "veil-flash-hider2",
+    "name": "Veil Flash Hider2",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "iron",
+        "quantity": 0.037,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "tungsten",
+        "quantity": 0.012,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "veil-flash-hider3",
+    "name": "Veil Flash Hider3",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "iron",
+        "quantity": 0.043,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "tungsten",
+        "quantity": 0.014,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "emod-stabilizer1",
+    "name": "Emod Stabilizer1",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "iron",
+        "quantity": 0.037,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "tungsten",
+        "quantity": 0.012,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "emod-stabilizer2",
+    "name": "Emod Stabilizer2",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "iron",
+        "quantity": 0.056,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "tungsten",
+        "quantity": 0.018,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "stoic-suppressor1",
+    "name": "Stoic Suppressor1",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "iron",
+        "quantity": 0.037,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "tungsten",
+        "quantity": 0.012,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "stoic-suppressor2",
+    "name": "Stoic Suppressor2",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "iron",
+        "quantity": 0.056,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "tungsten",
+        "quantity": 0.018,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "stoic-suppressor3",
+    "name": "Stoic Suppressor3",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "iron",
+        "quantity": 0.065,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "tungsten",
+        "quantity": 0.02,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "pt1-1x-holographic",
+    "name": "PT1 (1x Holographic)",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "quartz",
+        "quantity": 0.043,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hephaestanite",
+        "quantity": 0.039,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "ee16-16x-telescopic",
+    "name": "EE16 (16x Telescopic)",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "quartz",
+        "quantity": 0.15,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hephaestanite",
+        "quantity": 0.14,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "ee08-8x-telescopic",
+    "name": "EE08 (8x Telescopic)",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "quartz",
+        "quantity": 0.15,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hephaestanite",
+        "quantity": 0.14,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "ot4-rf-4x-telescopic",
+    "name": "OT4-RF (4x Telescopic)",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "quartz",
+        "quantity": 0.13,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hephaestanite",
+        "quantity": 0.11,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "myers-4x-telescopic",
+    "name": "Myers (4x Telescopic)",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "quartz",
+        "quantity": 0.15,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hephaestanite",
+        "quantity": 0.13,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "touchstone-8x-monitor",
+    "name": "Touchstone (8x Monitor)",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "quartz",
+        "quantity": 0.17,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hephaestanite",
+        "quantity": 0.15,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "rd-1-jaeger-1x-red-dot",
+    "name": "RD-1 Jaeger (1x Red Dot)",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "quartz",
+        "quantity": 0.043,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hephaestanite",
+        "quantity": 0.039,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "ts-25-basara-2-5x-telescopic",
+    "name": "TS-25 Basara (2.5x Telescopic)",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "quartz",
+        "quantity": 0.13,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hephaestanite",
+        "quantity": 0.12,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "omarof-16x-telescopic",
+    "name": "Omarof (16x Telescopic)",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "quartz",
+        "quantity": 0.14,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hephaestanite",
+        "quantity": 0.13,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "gamma-plus-3x-holographic",
+    "name": "Gamma Plus (3x Holographic)",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "quartz",
+        "quantity": 0.095,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hephaestanite",
+        "quantity": 0.086,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "delta-ll-1x-reflex",
+    "name": "Delta LL (1x Reflex)",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "quartz",
+        "quantity": 0.076,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hephaestanite",
+        "quantity": 0.069,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "farsight-8x-telescopic",
+    "name": "FarSight (8x Telescopic)",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "quartz",
+        "quantity": 0.13,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hephaestanite",
+        "quantity": 0.12,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "tracer-laser-pointer-orange",
+    "name": "Tracer Laser Pointer Orange",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "quartz",
+        "quantity": 0.027,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.03,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "tracer-laser-pointer-green",
+    "name": "Tracer Laser Pointer Green",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "quartz",
+        "quantity": 0.027,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.03,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "fieldlite-flashlight-yellow",
+    "name": "FieldLite Flashlight Yellow",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "quartz",
+        "quantity": 0.027,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.03,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "lux-flashlight",
+    "name": "Lux Flashlight",
+    "category": "misc",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "quartz",
+        "quantity": 0.027,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.03,
+        "unit": "SCU"
+      }
+    ],
+    "slots": []
+  },
+  {
+    "id": "gp-33-mod-grenade-launcher",
+    "name": "GP-33 MOD Grenade Launcher",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "lindinium",
+        "quantity": 0.06,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hephaestanite",
+        "quantity": 0.04,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "iron",
+        "quantity": 0.03,
+        "unit": "SCU"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "lindinium",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.2,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.8
+      },
+      {
+        "slot_id": "STOCK:",
+        "item_id": "hephaestanite",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.2,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.8
+      },
+      {
+        "slot_id": "BARREL:",
+        "item_id": "iron",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "gp-33-mod-ashfall-grenade-launcher",
+    "name": "GP-33 MOD \"Ashfall\" Grenade Launcher",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "lindinium",
+        "quantity": 0.06,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hephaestanite",
+        "quantity": 0.04,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "iron",
+        "quantity": 0.03,
+        "unit": "SCU"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "lindinium",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.2,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.8
+      },
+      {
+        "slot_id": "STOCK:",
+        "item_id": "hephaestanite",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.2,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.8
+      },
+      {
+        "slot_id": "BARREL:",
+        "item_id": "iron",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "verdict-lmg",
+    "name": "Verdict LMG",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.06,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hadanite",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "hadanite",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "verdict-adder-camo-lmg",
+    "name": "Verdict \"Adder Camo\" LMG",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.06,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hadanite",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "hadanite",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "verdict-urban-camo-lmg",
+    "name": "Verdict \"Urban Camo\" LMG",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.06,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hadanite",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "hadanite",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "verdict-dire-camo-lmg",
+    "name": "Verdict \"Dire Camo\" LMG",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.06,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hadanite",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "hadanite",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "verdict-copse-camo-lmg",
+    "name": "Verdict \"Copse Camo\" LMG",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.06,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hadanite",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "hadanite",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "verdict-derivation-lmg",
+    "name": "Verdict \"Derivation\" LMG",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.06,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hadanite",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "hadanite",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "verdict-barricade-lmg",
+    "name": "Verdict \"Barricade\" LMG",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.06,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hadanite",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "hadanite",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "verdict-rancor-lmg",
+    "name": "Verdict \"Rancor\" LMG",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.06,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hadanite",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "hadanite",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "verdict-memoir-lmg",
+    "name": "Verdict \"Memoir\" LMG",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.06,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hadanite",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "hadanite",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "fsk-8-combat-knife",
+    "name": "FSK-8 Combat Knife",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "savrilium",
+        "quantity": 0.05,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "ouratite",
+        "quantity": 0.02,
+        "unit": "SCU"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "savrilium",
+        "stat": "Impact Force",
+        "q0_modifier": 0.95,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.05
+      },
+      {
+        "slot_id": "GRIP",
+        "item_id": "ouratite",
+        "stat": "Impact Force",
+        "q0_modifier": 0.85,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.15
+      }
+    ]
+  },
+  {
+    "id": "fsk-8-ghost-combat-knife",
+    "name": "FSK-8 \"Ghost\" Combat Knife",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "savrilium",
+        "quantity": 0.05,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "ouratite",
+        "quantity": 0.02,
+        "unit": "SCU"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "savrilium",
+        "stat": "Impact Force",
+        "q0_modifier": 0.95,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.05
+      },
+      {
+        "slot_id": "GRIP",
+        "item_id": "ouratite",
+        "stat": "Impact Force",
+        "q0_modifier": 0.85,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.15
+      }
+    ]
+  },
+  {
+    "id": "lh86-voyager-pistol",
+    "name": "LH86 \"Voyager\" Pistol",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "aluminum",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "hephaestanite",
+        "quantity": 0.01,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "iron",
+        "quantity": 0.01,
+        "unit": "SCU"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "aluminum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.2,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.8
+      },
+      {
+        "slot_id": "GRIP:",
+        "item_id": "hephaestanite",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.2,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.8
+      },
+      {
+        "slot_id": "BARREL:",
+        "item_id": "iron",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "hellion-pistol",
+    "name": "Hellion Pistol",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "lindinium",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.01,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "dolivine",
+        "quantity": 4,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "lindinium",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "dolivine",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "hellion-adder-camo-pistol",
+    "name": "Hellion \"Adder Camo\" Pistol",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "lindinium",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.01,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "dolivine",
+        "quantity": 4,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "lindinium",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "dolivine",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "hellion-urban-camo-pistol",
+    "name": "Hellion \"Urban Camo\" Pistol",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "lindinium",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.01,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "dolivine",
+        "quantity": 4,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "lindinium",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "dolivine",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "hellion-dire-camo-pistol",
+    "name": "Hellion \"Dire Camo\" Pistol",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "lindinium",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.01,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "dolivine",
+        "quantity": 4,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "lindinium",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "dolivine",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "hellion-copse-camo-pistol",
+    "name": "Hellion \"Copse Camo\" Pistol",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "lindinium",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.01,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "dolivine",
+        "quantity": 4,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "lindinium",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "dolivine",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "hellion-esquire-pistol",
+    "name": "Hellion \"Esquire\" Pistol",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "lindinium",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.01,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "dolivine",
+        "quantity": 4,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "lindinium",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "dolivine",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "hellion-primetime-pistol",
+    "name": "Hellion \"Primetime\" Pistol",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "lindinium",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.01,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "dolivine",
+        "quantity": 4,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "lindinium",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "dolivine",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "hellion-goodnite-pistol",
+    "name": "Hellion \"Goodnite\" Pistol",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "lindinium",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.01,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "dolivine",
+        "quantity": 4,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "lindinium",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "dolivine",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "model-k2-rifle",
+    "name": "Model-K2 Rifle",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.04,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "dolivine",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "dolivine",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "model-k2-adder-camo-rifle",
+    "name": "Model-K2 \"Adder Camo\" Rifle",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.04,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "dolivine",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "dolivine",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "model-k2-urban-camo-rifle",
+    "name": "Model-K2 \"Urban Camo\" Rifle",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.04,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "dolivine",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "dolivine",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "model-k2-dire-camo-rifle",
+    "name": "Model-K2 \"Dire Camo\" Rifle",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.04,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "dolivine",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "dolivine",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "model-k2-copse-camo-rifle",
+    "name": "Model-K2 \"Copse Camo\" Rifle",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.04,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "dolivine",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "dolivine",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "model-k2-metallic-gray-rifle",
+    "name": "Model-K2 \"Metallic Gray\" Rifle",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.04,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "dolivine",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "dolivine",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "model-k2-dark-matter-rifle",
+    "name": "Model-K2 \"Dark Matter\" Rifle",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.04,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "dolivine",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "dolivine",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "model-k2-red-and-black-rifle",
+    "name": "Model-K2 \"Red and Black\" Rifle",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.04,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "dolivine",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "dolivine",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "model-k2-dark-gray-rifle",
+    "name": "Model-K2 \"Dark Gray\" Rifle",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.04,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "dolivine",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "dolivine",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "skarnov-rifle",
+    "name": "Skarnov Rifle",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.04,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "dolivine",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "dolivine",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "skarnov-ferrite-rifle",
+    "name": "Skarnov \"Ferrite\" Rifle",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.04,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "sadaryx",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "sadaryx",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "skarnov-relay-rifle",
+    "name": "Skarnov \"Relay\" Rifle",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.04,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "sadaryx",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "sadaryx",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
+  },
+  {
+    "id": "skarnov-sparkplug-rifle",
+    "name": "Skarnov \"Sparkplug\" Rifle",
+    "category": "weapon",
+    "tier": 0,
+    "output_qty": 1,
+    "output_image_url": null,
+    "ingredients": [
+      {
+        "item_id": "corundum",
+        "quantity": 0.04,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "copper",
+        "quantity": 0.02,
+        "unit": "SCU"
+      },
+      {
+        "item_id": "sadaryx",
+        "quantity": 1,
+        "unit": "count"
+      }
+    ],
+    "slots": [
+      {
+        "slot_id": "FRAME",
+        "item_id": "corundum",
+        "stat": "Recoil Smoothness",
+        "q0_modifier": 1.4,
+        "q500_modifier": 1,
+        "q1000_modifier": 0.6
+      },
+      {
+        "slot_id": "WIRING:",
+        "item_id": "copper",
+        "stat": "Fire Rate",
+        "q0_modifier": 0.88,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.12
+      },
+      {
+        "slot_id": "LENSES",
+        "item_id": "sadaryx",
+        "stat": "Impact Force",
+        "q0_modifier": 0.925,
+        "q500_modifier": 1,
+        "q1000_modifier": 1.075
+      }
+    ]
   }
 ]

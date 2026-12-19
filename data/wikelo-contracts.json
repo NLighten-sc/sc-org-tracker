@@ -788,7 +788,7 @@
   "image_url": null,
   "ingredients": [
    {
-    "item_id": "metamaterial_152",
+    "item_id": "metamaterial_146",
     "quantity": 1,
     "unit": "count"
    }
@@ -805,7 +805,7 @@
   "image_url": null,
   "ingredients": [
    {
-    "item_id": "metamaterial_146",
+    "item_id": "metamaterial_152",
     "quantity": 1,
     "unit": "count"
    }
@@ -1020,6 +1020,60 @@
    }
   ],
   "game_id": "TheCollector_Vehicle_Medium_GuardianMX"
+ },
+ {
+  "id": "wk_ironclad_fight_better",
+  "name": "Ironclad Fight Better",
+  "category": "ship",
+  "reward": "Drake Ironclad Assault Wikelo War Special",
+  "reputation_required": "New Customer",
+  "delivery_station": "Any Wikelo Emporium",
+  "image_url": null,
+  "ingredients": [
+   {
+    "item_id": "metamaterial_152",
+    "quantity": 12,
+    "unit": "count"
+   },
+   {
+    "item_id": "metamaterial_test_173",
+    "quantity": 7,
+    "unit": "count"
+   },
+   {
+    "item_id": "metamaterial_test_188",
+    "quantity": 10,
+    "unit": "count"
+   }
+  ],
+  "game_id": "TheCollector_Vehicle_IroncladAssault"
+ },
+ {
+  "id": "wk_ironclad_work_harder",
+  "name": "Ironclad Work Harder",
+  "category": "ship",
+  "reward": "Drake Ironclad Wikelo Work Special",
+  "reputation_required": "New Customer",
+  "delivery_station": "Any Wikelo Emporium",
+  "image_url": null,
+  "ingredients": [
+   {
+    "item_id": "metamaterial_146",
+    "quantity": 15,
+    "unit": "count"
+   },
+   {
+    "item_id": "metamaterial_test_173",
+    "quantity": 7,
+    "unit": "count"
+   },
+   {
+    "item_id": "metamaterial_test_188",
+    "quantity": 3,
+    "unit": "count"
+   }
+  ],
+  "game_id": "TheCollector_Vehicle_IroncladBase"
  },
  {
   "id": "wk_make_a_ursa_mod",
@@ -1363,6 +1417,23 @@
    }
   ],
   "game_id": "TheCollector_Vehicle_Medium_Peregrine"
+ },
+ {
+  "id": "wk_pitbull_no_bark",
+  "name": "Pitbull No Bark",
+  "category": "ship",
+  "reward": "Drake Pitbull Wikelo Sneak Special",
+  "reputation_required": "New Customer",
+  "delivery_station": "Any Wikelo Emporium",
+  "image_url": null,
+  "ingredients": [
+   {
+    "item_id": "metamaterial_test_173",
+    "quantity": 1,
+    "unit": "count"
+   }
+  ],
+  "game_id": "TheCollector_Vehicle_Pitbull"
  },
  {
   "id": "wk_prospects_look_good",
@@ -1834,6 +1905,50 @@
   "game_id": "TheCollector_Vehicle_Large_Crusader_A2 "
  },
  {
+  "id": "wk_starlite_shine_brighter",
+  "name": "Starlite Shine Brighter",
+  "category": "ship",
+  "reward": "MISC Starlite Wikelo Work Special",
+  "reputation_required": "New Customer",
+  "delivery_station": "Any Wikelo Emporium",
+  "image_url": null,
+  "ingredients": [
+   {
+    "item_id": "metamaterial_146",
+    "quantity": 1,
+    "unit": "count"
+   },
+   {
+    "item_id": "metamaterial_152",
+    "quantity": 1,
+    "unit": "count"
+   }
+  ],
+  "game_id": "TheCollector_Vehicle_Starlite"
+ },
+ {
+  "id": "wk_tiburon_you_want",
+  "name": "Tiburon? You want?",
+  "category": "ship",
+  "reward": "Aegis Tiburon Wikelo War Special",
+  "reputation_required": "New Customer",
+  "delivery_station": "Any Wikelo Emporium",
+  "image_url": null,
+  "ingredients": [
+   {
+    "item_id": "metamaterial_test_173",
+    "quantity": 11,
+    "unit": "count"
+   },
+   {
+    "item_id": "metamaterial_test_188",
+    "quantity": 11,
+    "unit": "count"
+   }
+  ],
+  "game_id": "TheCollector_Vehicle_Tiburon"
+ },
+ {
   "id": "wk_upgrade_intrepid",
   "name": "Upgrade Intrepid",
   "category": "ship",
@@ -1982,7 +2097,7 @@
   "id": "wk_zeus_cargo_special",
   "name": "Zeus Cargo Special",
   "category": "ship",
-  "reward": "RSI Zeus Mk II CL",
+  "reward": "RSI Zeus Mk II CL Wikelo Work Special",
   "reputation_required": "New Customer",
   "delivery_station": "Any Wikelo Emporium",
   "image_url": null,

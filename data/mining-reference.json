@@ -102,15 +102,15 @@
    "role": "heavysalvage"
   },
   {
-   "code": "AEGS_Reclaimer_BIS2024_Temp",
+   "code": "AEGS_Reclaimer_Boarded_001",
    "name": "Aegis Reclaimer",
    "use": "salvage",
    "kind": "ship",
    "role": "heavysalvage"
   },
   {
-   "code": "AEGS_Reclaimer_Showdown",
-   "name": "Aegis Reclaimer 2949 Best In Show Edition",
+   "code": "AEGS_Reclaimer_Boarded_002",
+   "name": "Aegis Reclaimer",
    "use": "salvage",
    "kind": "ship",
    "role": "heavysalvage"

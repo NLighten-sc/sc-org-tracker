@@ -1,7 +1,7 @@
 {
- "_source": "https://sc-craft.tools/api/blueprints (sc-craft.tools, extracted from game files) + game files via scripts/import-crafting.mjs (SC Crafter backup)",
- "game_version": "LIVE-4.10.2-12881860 + game files 4.10.3",
- "fetched_at": "2026-10-28T22:54:58.570Z",
+ "_source": "https://sc-craft.tools/api/blueprints (sc-craft.tools, extracted from game files)",
+ "game_version": "LIVE-5.0.0-13468618",
+ "fetched_at": "2026-12-19T09:28:21.079Z",
  "blueprints": {
   "10-series-greatsword-cannon": {
    "craft_time_seconds": 960,
@@ -9681,7 +9681,16 @@
      ]
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
   },
   "arden-sl-arms": {
    "craft_time_seconds": 120,
@@ -11152,7 +11161,16 @@
      ]
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
   },
   "aril-core": {
    "craft_time_seconds": 190,
@@ -19453,11 +19471,11 @@
    ],
    "base_stats": {
     "Min Temp": {
-     "value": 2,
+     "value": -5,
      "unit": "°C"
     },
     "Max Temp": {
-     "value": 32,
+     "value": 50,
      "unit": "°C"
     }
    }
@@ -23037,7 +23055,7 @@
    ],
    "base_stats": {
     "Min Temp": {
-     "value": -5,
+     "value": -31,
      "unit": "°C"
     },
     "Max Temp": {
@@ -23091,7 +23109,7 @@
    ],
    "base_stats": {
     "Min Temp": {
-     "value": -5,
+     "value": -31,
      "unit": "°C"
     },
     "Max Temp": {
@@ -25860,7 +25878,16 @@
      "effects": []
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
   },
   "chiron-core": {
    "craft_time_seconds": 150,
@@ -28584,6 +28611,68 @@
     }
    }
   },
+  "corbel-arms-raider-camo": {
+   "craft_time_seconds": 90,
+   "slots": [
+    {
+     "slot": "CASING",
+     "item_id": "laranite",
+     "item_name": "Laranite",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Damage Mitigation",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.9,
+       "at_max": 1.1
+      }
+     ]
+    },
+    {
+     "slot": "INSULATIVE LINER",
+     "item_id": "aslarite",
+     "item_name": "Aslarite",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Max Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      },
+      {
+       "stat": "Min Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      }
+     ]
+    },
+    {
+     "slot": "CASING WEAVE",
+     "item_id": "titanium",
+     "item_name": "Titanium",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {
+    "Min Temp": {
+     "value": -70,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 100,
+     "unit": "°C"
+    }
+   }
+  },
   "corbel-arms-smolder": {
    "craft_time_seconds": 90,
    "slots": [
@@ -28833,6 +28922,68 @@
    }
   },
   "corbel-core-patina": {
+   "craft_time_seconds": 90,
+   "slots": [
+    {
+     "slot": "CASING",
+     "item_id": "laranite",
+     "item_name": "Laranite",
+     "quantity": 0.07,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Damage Mitigation",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.85,
+       "at_max": 1.1
+      }
+     ]
+    },
+    {
+     "slot": "INSULATIVE LINER",
+     "item_id": "aslarite",
+     "item_name": "Aslarite",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Max Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      },
+      {
+       "stat": "Min Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      }
+     ]
+    },
+    {
+     "slot": "CASING WEAVE",
+     "item_id": "titanium",
+     "item_name": "Titanium",
+     "quantity": 0.07,
+     "min_quality": 500,
+     "effects": []
+    }
+   ],
+   "base_stats": {
+    "Min Temp": {
+     "value": -70,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 100,
+     "unit": "°C"
+    }
+   }
+  },
+  "corbel-core-raider-camo": {
    "craft_time_seconds": 90,
    "slots": [
     {
@@ -29204,6 +29355,68 @@
     }
    }
   },
+  "corbel-helmet-raider-camo": {
+   "craft_time_seconds": 90,
+   "slots": [
+    {
+     "slot": "CASING",
+     "item_id": "laranite",
+     "item_name": "Laranite",
+     "quantity": 0.05,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Damage Mitigation",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.9,
+       "at_max": 1.1
+      }
+     ]
+    },
+    {
+     "slot": "INSULATIVE LINER",
+     "item_id": "aslarite",
+     "item_name": "Aslarite",
+     "quantity": 0.01,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Max Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      },
+      {
+       "stat": "Min Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      }
+     ]
+    },
+    {
+     "slot": "CASING WEAVE",
+     "item_id": "titanium",
+     "item_name": "Titanium",
+     "quantity": 0.05,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {
+    "Min Temp": {
+     "value": -70,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 100,
+     "unit": "°C"
+    }
+   }
+  },
   "corbel-helmet-smolder": {
    "craft_time_seconds": 90,
    "slots": [
@@ -29453,6 +29666,68 @@
    }
   },
   "corbel-legs-patina": {
+   "craft_time_seconds": 90,
+   "slots": [
+    {
+     "slot": "CASING",
+     "item_id": "laranite",
+     "item_name": "Laranite",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Damage Mitigation",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.9,
+       "at_max": 1.1
+      }
+     ]
+    },
+    {
+     "slot": "INSULATIVE LINER",
+     "item_id": "aslarite",
+     "item_name": "Aslarite",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Max Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      },
+      {
+       "stat": "Min Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      }
+     ]
+    },
+    {
+     "slot": "CASING WEAVE",
+     "item_id": "titanium",
+     "item_name": "Titanium",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {
+    "Min Temp": {
+     "value": -70,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 100,
+     "unit": "°C"
+    }
+   }
+  },
+  "corbel-legs-raider-camo": {
    "craft_time_seconds": 90,
    "slots": [
     {
@@ -30258,7 +30533,16 @@
      "effects": []
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
   },
   "csp-68l-backpack": {
    "craft_time_seconds": 90,
@@ -30303,7 +30587,16 @@
      ]
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
   },
   "csp-68m-backpack": {
    "craft_time_seconds": 90,
@@ -30317,7 +30610,16 @@
      "effects": []
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
   },
   "custodian-big-boss-smg": {
    "craft_time_seconds": 120,
@@ -33432,6 +33734,28 @@
    ],
    "base_stats": {}
   },
+  "delta-ll-1x-reflex": {
+   "craft_time_seconds": 30,
+   "slots": [
+    {
+     "slot": "LENSES",
+     "item_id": "quartz",
+     "item_name": "Quartz",
+     "quantity": 0.076,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "CASING",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.069,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
   "deltamax": {
    "craft_time_seconds": 840,
    "slots": [
@@ -33818,6 +34142,102 @@
          "q_max": 1000,
          "at_min": 1,
          "at_max": 1.2
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "base_stats": {}
+  },
+  "deterrent": {
+   "craft_time_seconds": 90,
+   "slots": [
+    {
+     "slot": "SHELL",
+     "item_id": "riccite",
+     "item_name": "Riccite",
+     "quantity": 3.5,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Integrity",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2,
+       "ranges": [
+        {
+         "q_min": 0,
+         "q_max": 500,
+         "at_min": 0.8,
+         "at_max": 1
+        },
+        {
+         "q_min": 501,
+         "q_max": 1000,
+         "at_min": 1,
+         "at_max": 1.2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slot": "FIELD ARRAY",
+     "item_id": "riccite",
+     "item_name": "Riccite",
+     "quantity": 5.7,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Max. Shield Strength",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.9,
+       "at_max": 1.1,
+       "ranges": [
+        {
+         "q_min": 0,
+         "q_max": 500,
+         "at_min": 0.9,
+         "at_max": 1
+        },
+        {
+         "q_min": 501,
+         "q_max": 1000,
+         "at_min": 1,
+         "at_max": 1.1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slot": "FREQUENCY CONTROLLER",
+     "item_id": "beradom",
+     "item_name": "Beradom",
+     "quantity": 495,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Max. Shield Strength",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.9,
+       "at_max": 1.1,
+       "ranges": [
+        {
+         "q_min": 0,
+         "q_max": 500,
+         "at_min": 0.9,
+         "at_max": 1
+        },
+        {
+         "q_min": 501,
+         "q_max": 1000,
+         "at_min": 1,
+         "at_max": 1.1
         }
        ]
       }
@@ -37255,6 +37675,50 @@
    ],
    "base_stats": {}
   },
+  "ee08-8x-telescopic": {
+   "craft_time_seconds": 60,
+   "slots": [
+    {
+     "slot": "LENSES",
+     "item_id": "quartz",
+     "item_name": "Quartz",
+     "quantity": 0.15,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "CASING",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.14,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
+  "ee16-16x-telescopic": {
+   "craft_time_seconds": 60,
+   "slots": [
+    {
+     "slot": "LENSES",
+     "item_id": "quartz",
+     "item_name": "Quartz",
+     "quantity": 0.15,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "CASING",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.14,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
   "elsen": {
    "craft_time_seconds": 840,
    "slots": [
@@ -37347,6 +37811,50 @@
        ]
       }
      ]
+    }
+   ],
+   "base_stats": {}
+  },
+  "emod-stabilizer1": {
+   "craft_time_seconds": 30,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "iron",
+     "item_name": "Iron",
+     "quantity": 0.037,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "BARREL",
+     "item_id": "tungsten",
+     "item_name": "Tungsten",
+     "quantity": 0.012,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
+  "emod-stabilizer2": {
+   "craft_time_seconds": 45,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "iron",
+     "item_name": "Iron",
+     "quantity": 0.056,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "BARREL",
+     "item_id": "tungsten",
+     "item_name": "Tungsten",
+     "quantity": 0.018,
+     "min_quality": null,
+     "effects": []
     }
    ],
    "base_stats": {}
@@ -38942,6 +39450,28 @@
    ],
    "base_stats": {}
   },
+  "farsight-8x-telescopic": {
+   "craft_time_seconds": 60,
+   "slots": [
+    {
+     "slot": "LENSES",
+     "item_id": "quartz",
+     "item_name": "Quartz",
+     "quantity": 0.13,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "CASING",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.12,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
   "fawad": {
    "craft_time_seconds": 540,
    "slots": [
@@ -39603,6 +40133,28 @@
      "unit": "°C"
     }
    }
+  },
+  "fieldlite-flashlight-yellow": {
+   "craft_time_seconds": 30,
+   "slots": [
+    {
+     "slot": "EMITTER",
+     "item_id": "quartz",
+     "item_name": "Quartz",
+     "quantity": 0.027,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.03,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
   },
   "fierell-cascade": {
    "craft_time_seconds": 870,
@@ -42599,6 +43151,138 @@
    ],
    "base_stats": {}
   },
+  "fsk-8-ghost-combat-knife": {
+   "craft_time_seconds": 210,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "savrilium",
+     "item_name": "Savrilium",
+     "quantity": 0.05,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.95,
+       "at_max": 1.05,
+       "ranges": [
+        {
+         "q_min": 0,
+         "q_max": 499,
+         "at_min": 0.95,
+         "at_max": 1
+        },
+        {
+         "q_min": 500,
+         "q_max": 1000,
+         "at_min": 1,
+         "at_max": 1.05
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slot": "GRIP",
+     "item_id": "ouratite",
+     "item_name": "Ouratite",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.85,
+       "at_max": 1.15,
+       "ranges": [
+        {
+         "q_min": 0,
+         "q_max": 499,
+         "at_min": 0.85,
+         "at_max": 1
+        },
+        {
+         "q_min": 500,
+         "q_max": 1000,
+         "at_min": 1,
+         "at_max": 1.15
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "base_stats": {}
+  },
+  "fsk-8-combat-knife": {
+   "craft_time_seconds": 210,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "savrilium",
+     "item_name": "Savrilium",
+     "quantity": 0.05,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.95,
+       "at_max": 1.05,
+       "ranges": [
+        {
+         "q_min": 0,
+         "q_max": 499,
+         "at_min": 0.95,
+         "at_max": 1
+        },
+        {
+         "q_min": 500,
+         "q_max": 1000,
+         "at_min": 1,
+         "at_max": 1.05
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slot": "GRIP",
+     "item_id": "ouratite",
+     "item_name": "Ouratite",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.85,
+       "at_max": 1.15,
+       "ranges": [
+        {
+         "q_min": 0,
+         "q_max": 499,
+         "at_min": 0.85,
+         "at_max": 1
+        },
+        {
+         "q_min": 500,
+         "q_max": 1000,
+         "at_min": 1,
+         "at_max": 1.15
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "base_stats": {}
+  },
   "fulgur": {
    "craft_time_seconds": 1770,
    "slots": [
@@ -45557,6 +46241,28 @@
    ],
    "base_stats": {}
   },
+  "gamma-plus-3x-holographic": {
+   "craft_time_seconds": 30,
+   "slots": [
+    {
+     "slot": "LENSES",
+     "item_id": "quartz",
+     "item_name": "Quartz",
+     "quantity": 0.095,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "CASING",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.086,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
   "gammamax": {
    "craft_time_seconds": 1200,
    "slots": [
@@ -48075,6 +48781,194 @@
    ],
    "base_stats": {}
   },
+  "gp-33-mod-ashfall-grenade-launcher": {
+   "craft_time_seconds": 240,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "lindinium",
+     "item_name": "Lindinium",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.2,
+       "at_max": 0.8
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.2,
+       "at_max": 0.8
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.2,
+       "at_max": 0.8
+      }
+     ]
+    },
+    {
+     "slot": "STOCK",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.04,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.2,
+       "at_max": 0.8
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.2,
+       "at_max": 0.8
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.2,
+       "at_max": 0.8
+      }
+     ]
+    },
+    {
+     "slot": "BARREL",
+     "item_id": "iron",
+     "item_name": "Iron",
+     "quantity": 0.03,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      },
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 60,
+     "unit": "rpm"
+    }
+   }
+  },
+  "gp-33-mod-grenade-launcher": {
+   "craft_time_seconds": 240,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "lindinium",
+     "item_name": "Lindinium",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.2,
+       "at_max": 0.8
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.2,
+       "at_max": 0.8
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.2,
+       "at_max": 0.8
+      }
+     ]
+    },
+    {
+     "slot": "STOCK",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.04,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.2,
+       "at_max": 0.8
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.2,
+       "at_max": 0.8
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.2,
+       "at_max": 0.8
+      }
+     ]
+    },
+    {
+     "slot": "BARREL",
+     "item_id": "iron",
+     "item_name": "Iron",
+     "quantity": 0.03,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      },
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 60,
+     "unit": "rpm"
+    }
+   }
+  },
   "graupel": {
    "craft_time_seconds": 600,
    "slots": [
@@ -49139,6 +50033,612 @@
        "at_max": 1.2
       }
      ]
+    }
+   ],
+   "base_stats": {}
+  },
+  "hellion-adder-camo-pistol": {
+   "craft_time_seconds": 90,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "lindinium",
+     "item_name": "Lindinium",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.01,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 4,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 180,
+     "unit": "rpm"
+    }
+   }
+  },
+  "hellion-copse-camo-pistol": {
+   "craft_time_seconds": 90,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "lindinium",
+     "item_name": "Lindinium",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.01,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 4,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 180,
+     "unit": "rpm"
+    }
+   }
+  },
+  "hellion-dire-camo-pistol": {
+   "craft_time_seconds": 90,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "lindinium",
+     "item_name": "Lindinium",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.01,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 4,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 180,
+     "unit": "rpm"
+    }
+   }
+  },
+  "hellion-esquire-pistol": {
+   "craft_time_seconds": 90,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "lindinium",
+     "item_name": "Lindinium",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.01,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 4,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 180,
+     "unit": "rpm"
+    }
+   }
+  },
+  "hellion-goodnite-pistol": {
+   "craft_time_seconds": 90,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "lindinium",
+     "item_name": "Lindinium",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.01,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 4,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 180,
+     "unit": "rpm"
+    }
+   }
+  },
+  "hellion-primetime-pistol": {
+   "craft_time_seconds": 90,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "lindinium",
+     "item_name": "Lindinium",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.01,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 4,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 180,
+     "unit": "rpm"
+    }
+   }
+  },
+  "hellion-urban-camo-pistol": {
+   "craft_time_seconds": 90,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "lindinium",
+     "item_name": "Lindinium",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.01,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 4,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 180,
+     "unit": "rpm"
+    }
+   }
+  },
+  "hellion-pistol": {
+   "craft_time_seconds": 90,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "lindinium",
+     "item_name": "Lindinium",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.01,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 4,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 180,
+     "unit": "rpm"
+    }
+   }
+  },
+  "hellion-pistol-plasma-round": {
+   "craft_time_seconds": 10,
+   "slots": [
+    {
+     "slot": "MAGAZINE",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.01,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "CONDUIT CHANNEL",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.01,
+     "min_quality": null,
+     "effects": []
     }
    ],
    "base_stats": {}
@@ -58084,6 +59584,100 @@
     }
    }
   },
+  "lh86-voyager-pistol": {
+   "craft_time_seconds": 90,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "aluminum",
+     "item_name": "Aluminum",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.2,
+       "at_max": 0.8
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.2,
+       "at_max": 0.8
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.2,
+       "at_max": 0.8
+      }
+     ]
+    },
+    {
+     "slot": "GRIP",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.01,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.2,
+       "at_max": 0.8
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.2,
+       "at_max": 0.8
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.2,
+       "at_max": 0.8
+      }
+     ]
+    },
+    {
+     "slot": "BARREL",
+     "item_id": "iron",
+     "item_name": "Iron",
+     "quantity": 0.01,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      },
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 950,
+     "unit": "rpm"
+    }
+   }
+  },
   "lh86-warhawk-pistol": {
    "craft_time_seconds": 90,
    "slots": [
@@ -59389,6 +60983,28 @@
    ],
    "base_stats": {}
   },
+  "lux-flashlight": {
+   "craft_time_seconds": 30,
+   "slots": [
+    {
+     "slot": "EMITTER",
+     "item_id": "quartz",
+     "item_name": "Quartz",
+     "quantity": 0.027,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.03,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
   "luxcore": {
    "craft_time_seconds": 1170,
    "slots": [
@@ -59904,6 +61520,65 @@
     }
    }
   },
+  "m3a-cannon-raider-camo": {
+   "craft_time_seconds": 540,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "agricium",
+     "item_name": "Agricium",
+     "quantity": 0.36,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Integrity",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.9,
+       "at_max": 1.1
+      }
+     ]
+    },
+    {
+     "slot": "EMITTER",
+     "item_id": "hadanite",
+     "item_name": "Hadanite",
+     "quantity": 7,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.95,
+       "at_max": 1.05
+      }
+     ]
+    },
+    {
+     "slot": "APERTURE IRIS",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 7,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.95,
+       "at_max": 1.05
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 100,
+     "unit": "rpm"
+    }
+   }
+  },
   "m4a-cannon": {
    "craft_time_seconds": 960,
    "slots": [
@@ -59963,7 +61638,125 @@
     }
    }
   },
+  "m4a-cannon-raider-camo": {
+   "craft_time_seconds": 960,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "agricium",
+     "item_name": "Agricium",
+     "quantity": 0.64,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Integrity",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.9,
+       "at_max": 1.1
+      }
+     ]
+    },
+    {
+     "slot": "EMITTER",
+     "item_id": "hadanite",
+     "item_name": "Hadanite",
+     "quantity": 13,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.95,
+       "at_max": 1.05
+      }
+     ]
+    },
+    {
+     "slot": "APERTURE IRIS",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 13,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.95,
+       "at_max": 1.05
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 100,
+     "unit": "rpm"
+    }
+   }
+  },
   "m5a-cannon": {
+   "craft_time_seconds": 1680,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "agricium",
+     "item_name": "Agricium",
+     "quantity": 1.16,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Integrity",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.9,
+       "at_max": 1.1
+      }
+     ]
+    },
+    {
+     "slot": "EMITTER",
+     "item_id": "hadanite",
+     "item_name": "Hadanite",
+     "quantity": 23,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.95,
+       "at_max": 1.05
+      }
+     ]
+    },
+    {
+     "slot": "APERTURE IRIS",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 23,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.95,
+       "at_max": 1.05
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 100,
+     "unit": "rpm"
+    }
+   }
+  },
+  "m5a-cannon-raider-camo": {
    "craft_time_seconds": 1680,
    "slots": [
     {
@@ -60219,7 +62012,16 @@
      "effects": []
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
   },
   "macflex-arms": {
    "craft_time_seconds": 120,
@@ -61686,6 +63488,685 @@
    ],
    "base_stats": {}
   },
+  "model-k2-adder-camo-rifle": {
+   "craft_time_seconds": 150,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.04,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 560,
+     "unit": "rpm"
+    }
+   }
+  },
+  "model-k2-copse-camo-rifle": {
+   "craft_time_seconds": 150,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.04,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 560,
+     "unit": "rpm"
+    }
+   }
+  },
+  "model-k2-dark-gray-rifle": {
+   "craft_time_seconds": 150,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.04,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 560,
+     "unit": "rpm"
+    }
+   }
+  },
+  "model-k2-dark-matter-rifle": {
+   "craft_time_seconds": 150,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.04,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 560,
+     "unit": "rpm"
+    }
+   }
+  },
+  "model-k2-dire-camo-rifle": {
+   "craft_time_seconds": 150,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.04,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 560,
+     "unit": "rpm"
+    }
+   }
+  },
+  "model-k2-metallic-gray-rifle": {
+   "craft_time_seconds": 150,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.04,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 560,
+     "unit": "rpm"
+    }
+   }
+  },
+  "model-k2-red-and-black-rifle": {
+   "craft_time_seconds": 150,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.04,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 560,
+     "unit": "rpm"
+    }
+   }
+  },
+  "model-k2-urban-camo-rifle": {
+   "craft_time_seconds": 150,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.04,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 560,
+     "unit": "rpm"
+    }
+   }
+  },
+  "model-k2-rifle": {
+   "craft_time_seconds": 150,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.04,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 560,
+     "unit": "rpm"
+    }
+   }
+  },
+  "model-k2-rifle-battery-40-cap": {
+   "craft_time_seconds": 10,
+   "slots": [
+    {
+     "slot": "MAGAZINE",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "INTERNAL ARRAY",
+     "item_id": "quartz",
+     "item_name": "Quartz",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
   "monde-arms": {
    "craft_time_seconds": 270,
    "slots": [
@@ -62802,6 +65283,68 @@
     }
    }
   },
+  "monde-helmet-hemlock-camo": {
+   "craft_time_seconds": 270,
+   "slots": [
+    {
+     "slot": "ARMOURED CARAPACE",
+     "item_id": "ouratite",
+     "item_name": "Ouratite",
+     "quantity": 0.03,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Damage Mitigation",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.9,
+       "at_max": 1.1
+      }
+     ]
+    },
+    {
+     "slot": "INSULATIVE LINER",
+     "item_id": "aslarite",
+     "item_name": "Aslarite",
+     "quantity": 0.01,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Min Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      },
+      {
+       "stat": "Max Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      }
+     ]
+    },
+    {
+     "slot": "SUPPORT STRUCTURE",
+     "item_id": "savrilium",
+     "item_name": "Savrilium",
+     "quantity": 0.03,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {
+    "Min Temp": {
+     "value": -70,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 100,
+     "unit": "°C"
+    }
+   }
+  },
   "monde-helmet-hiro": {
    "craft_time_seconds": 270,
    "slots": [
@@ -63728,7 +66271,16 @@
      "effects": []
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
   },
   "monolith-backpack-shadowflux": {
    "craft_time_seconds": 105,
@@ -63742,7 +66294,16 @@
      "effects": []
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
   },
   "monolith-helmet": {
    "craft_time_seconds": 250,
@@ -63965,7 +66526,16 @@
      ]
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
   },
   "morozov-sh-arms": {
    "craft_time_seconds": 250,
@@ -65638,6 +68208,28 @@
     }
    }
   },
+  "myers-4x-telescopic": {
+   "craft_time_seconds": 45,
+   "slots": [
+    {
+     "slot": "LENSES",
+     "item_id": "quartz",
+     "item_name": "Quartz",
+     "quantity": 0.15,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "CASING",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.13,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
   "ndb-26-repeater": {
    "craft_time_seconds": 540,
    "slots": [
@@ -65844,11 +68436,11 @@
    ],
    "base_stats": {
     "Min Temp": {
-     "value": -30,
+     "value": -70,
      "unit": "°C"
     },
     "Max Temp": {
-     "value": 60,
+     "value": 100,
      "unit": "°C"
     }
    }
@@ -65882,11 +68474,11 @@
    ],
    "base_stats": {
     "Min Temp": {
-     "value": -30,
+     "value": -70,
      "unit": "°C"
     },
     "Max Temp": {
-     "value": 60,
+     "value": 100,
      "unit": "°C"
     }
    }
@@ -65920,11 +68512,11 @@
    ],
    "base_stats": {
     "Min Temp": {
-     "value": -30,
+     "value": -70,
      "unit": "°C"
     },
     "Max Temp": {
-     "value": 60,
+     "value": 100,
      "unit": "°C"
     }
    }
@@ -66922,7 +69514,16 @@
      "effects": []
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -225,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 75,
+     "unit": "°C"
+    }
+   }
   },
   "novikov-backpack-mire": {
    "craft_time_seconds": 90,
@@ -66936,7 +69537,16 @@
      "effects": []
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -225,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 75,
+     "unit": "°C"
+    }
+   }
   },
   "novikov-backpack-patina": {
    "craft_time_seconds": 90,
@@ -66950,7 +69560,16 @@
      "effects": []
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -225,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 75,
+     "unit": "°C"
+    }
+   }
   },
   "novikov-backpack-smolder": {
    "craft_time_seconds": 90,
@@ -66964,7 +69583,16 @@
      "effects": []
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -225,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 75,
+     "unit": "°C"
+    }
+   }
   },
   "novikov-exploration-suit": {
    "craft_time_seconds": 390,
@@ -67725,6 +70353,28 @@
      "unit": "°C"
     }
    }
+  },
+  "omarof-16x-telescopic": {
+   "craft_time_seconds": 60,
+   "slots": [
+    {
+     "slot": "LENSES",
+     "item_id": "quartz",
+     "item_name": "Quartz",
+     "quantity": 0.14,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "CASING",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.13,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
   },
   "omnisky-iii-cannon": {
    "craft_time_seconds": 540,
@@ -73949,6 +76599,28 @@
      "unit": "°C"
     }
    }
+  },
+  "ot4-rf-4x-telescopic": {
+   "craft_time_seconds": 45,
+   "slots": [
+    {
+     "slot": "LENSES",
+     "item_id": "quartz",
+     "item_name": "Quartz",
+     "quantity": 0.13,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "CASING",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.11,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
   },
   "overdrive": {
    "craft_time_seconds": 840,
@@ -80236,6 +82908,68 @@
     }
    }
   },
+  "palatino-arms-raider-camo": {
+   "craft_time_seconds": 270,
+   "slots": [
+    {
+     "slot": "CASING",
+     "item_id": "laranite",
+     "item_name": "Laranite",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Damage Mitigation",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.9,
+       "at_max": 1.1
+      }
+     ]
+    },
+    {
+     "slot": "INSULATIVE LINER",
+     "item_id": "aslarite",
+     "item_name": "Aslarite",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Max Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      },
+      {
+       "stat": "Min Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      }
+     ]
+    },
+    {
+     "slot": "CASING WEAVE",
+     "item_id": "savrilium",
+     "item_name": "Savrilium",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {
+    "Min Temp": {
+     "value": -70,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 100,
+     "unit": "°C"
+    }
+   }
+  },
   "palatino-arms-sunstone": {
    "craft_time_seconds": 270,
    "slots": [
@@ -80294,6 +83028,29 @@
     },
     "Max Temp": {
      "value": 100,
+     "unit": "°C"
+    }
+   }
+  },
+  "palatino-backpack-raider-camo": {
+   "craft_time_seconds": 105,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "ouratite",
+     "item_name": "Ouratite",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
      "unit": "°C"
     }
    }
@@ -80608,6 +83365,68 @@
     }
    }
   },
+  "palatino-core-raider-camo": {
+   "craft_time_seconds": 270,
+   "slots": [
+    {
+     "slot": "CASING",
+     "item_id": "laranite",
+     "item_name": "Laranite",
+     "quantity": 0.07,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Damage Mitigation",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.9,
+       "at_max": 1.1
+      }
+     ]
+    },
+    {
+     "slot": "INSULATIVE LINER",
+     "item_id": "aslarite",
+     "item_name": "Aslarite",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Max Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      },
+      {
+       "stat": "Min Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      }
+     ]
+    },
+    {
+     "slot": "CASING WEAVE",
+     "item_id": "savrilium",
+     "item_name": "Savrilium",
+     "quantity": 0.07,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {
+    "Min Temp": {
+     "value": -70,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 100,
+     "unit": "°C"
+    }
+   }
+  },
   "palatino-core-sunstone": {
    "craft_time_seconds": 270,
    "slots": [
@@ -80857,6 +83676,68 @@
    }
   },
   "palatino-helmet-moonfall": {
+   "craft_time_seconds": 270,
+   "slots": [
+    {
+     "slot": "CASING",
+     "item_id": "laranite",
+     "item_name": "Laranite",
+     "quantity": 0.05,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Damage Mitigation",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.9,
+       "at_max": 1.1
+      }
+     ]
+    },
+    {
+     "slot": "INSULATIVE LINER",
+     "item_id": "aslarite",
+     "item_name": "Aslarite",
+     "quantity": 0.01,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Max Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      },
+      {
+       "stat": "Min Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      }
+     ]
+    },
+    {
+     "slot": "CASING WEAVE",
+     "item_id": "savrilium",
+     "item_name": "Savrilium",
+     "quantity": 0.05,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {
+    "Min Temp": {
+     "value": -70,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 100,
+     "unit": "°C"
+    }
+   }
+  },
+  "palatino-helmet-raider-camo": {
    "craft_time_seconds": 270,
    "slots": [
     {
@@ -81229,6 +84110,68 @@
    }
   },
   "palatino-legs-necropolis": {
+   "craft_time_seconds": 270,
+   "slots": [
+    {
+     "slot": "CASING",
+     "item_id": "laranite",
+     "item_name": "Laranite",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Damage Mitigation",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.9,
+       "at_max": 1.1
+      }
+     ]
+    },
+    {
+     "slot": "INSULATIVE LINER",
+     "item_id": "aslarite",
+     "item_name": "Aslarite",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Max Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      },
+      {
+       "stat": "Min Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      }
+     ]
+    },
+    {
+     "slot": "CASING WEAVE",
+     "item_id": "savrilium",
+     "item_name": "Savrilium",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {
+    "Min Temp": {
+     "value": -70,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 100,
+     "unit": "°C"
+    }
+   }
+  },
+  "palatino-legs-raider-camo": {
    "craft_time_seconds": 270,
    "slots": [
     {
@@ -81966,7 +84909,16 @@
      "effects": []
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -75,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 225,
+     "unit": "°C"
+    }
+   }
   },
   "pembroke-exploration-suit": {
    "craft_time_seconds": 390,
@@ -83441,6 +86393,28 @@
        ]
       }
      ]
+    }
+   ],
+   "base_stats": {}
+  },
+  "pt1-1x-holographic": {
+   "craft_time_seconds": 30,
+   "slots": [
+    {
+     "slot": "LENSES",
+     "item_id": "quartz",
+     "item_name": "Quartz",
+     "quantity": 0.043,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "CASING",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.039,
+     "min_quality": null,
+     "effects": []
     }
    ],
    "base_stats": {}
@@ -85620,102 +88594,6 @@
    ],
    "base_stats": {}
   },
-  "radr-wlop-s03-lephari": {
-   "craft_time_seconds": 780,
-   "slots": [
-    {
-     "slot": "CASE",
-     "item_id": "tin",
-     "item_name": "Tin",
-     "quantity": 2,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Integrity",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2,
-       "ranges": [
-        {
-         "q_min": 0,
-         "q_max": 500,
-         "at_min": 0.8,
-         "at_max": 1
-        },
-        {
-         "q_min": 501,
-         "q_max": 1000,
-         "at_min": 1,
-         "at_max": 1.2
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "slot": "TRANSMITTER",
-     "item_id": "quartz",
-     "item_name": "Quartz",
-     "quantity": 0.8,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Min. Assist Distance",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2,
-       "ranges": [
-        {
-         "q_min": 0,
-         "q_max": 500,
-         "at_min": 0.8,
-         "at_max": 1
-        },
-        {
-         "q_min": 501,
-         "q_max": 1000,
-         "at_min": 1,
-         "at_max": 1.2
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "slot": "SIGNAL PROCESSOR",
-     "item_id": "silicon",
-     "item_name": "Silicon",
-     "quantity": 0.8,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Max. Assist Distance",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2,
-       "ranges": [
-        {
-         "q_min": 0,
-         "q_max": 500,
-         "at_min": 0.8,
-         "at_max": 1
-        },
-        {
-         "q_min": 501,
-         "q_max": 1000,
-         "at_min": 1,
-         "at_max": 1.2
-        }
-       ]
-      }
-     ]
-    }
-   ],
-   "base_stats": {}
-  },
   "rampart": {
    "craft_time_seconds": 720,
    "slots": [
@@ -86208,6 +89086,28 @@
      "item_id": "taranite",
      "item_name": "Taranite",
      "quantity": 0.01,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
+  "rd-1-jaeger-1x-red-dot": {
+   "craft_time_seconds": 30,
+   "slots": [
+    {
+     "slot": "LENSES",
+     "item_id": "quartz",
+     "item_name": "Quartz",
+     "quantity": 0.043,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "CASING",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.039,
      "min_quality": null,
      "effects": []
     }
@@ -88212,6 +91112,28 @@
     }
    }
   },
+  "salvo-frag-pistol-magazine-8-cap": {
+   "craft_time_seconds": 10,
+   "slots": [
+    {
+     "slot": "MAGAZINE",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.01,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "CORE",
+     "item_id": "torite",
+     "item_name": "Torite",
+     "quantity": 0.01,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
   "savoir": {
    "craft_time_seconds": 660,
    "slots": [
@@ -89898,6 +92820,81 @@
      "effects": []
     }
    ],
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
+  },
+  "sion-compensator1": {
+   "craft_time_seconds": 30,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "iron",
+     "item_name": "Iron",
+     "quantity": 0.037,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "BARREL",
+     "item_id": "tungsten",
+     "item_name": "Tungsten",
+     "quantity": 0.012,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
+  "sion-compensator2": {
+   "craft_time_seconds": 45,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "iron",
+     "item_name": "Iron",
+     "quantity": 0.056,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "BARREL",
+     "item_id": "tungsten",
+     "item_name": "Tungsten",
+     "quantity": 0.018,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
+  "sion-compensator3": {
+   "craft_time_seconds": 60,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "iron",
+     "item_name": "Iron",
+     "quantity": 0.065,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "BARREL",
+     "item_id": "tungsten",
+     "item_name": "Tungsten",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
    "base_stats": {}
   },
   "siren": {
@@ -89992,6 +92989,393 @@
        ]
       }
      ]
+    }
+   ],
+   "base_stats": {}
+  },
+  "skarnov-ferrite-rifle": {
+   "craft_time_seconds": 150,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.04,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "sadaryx",
+     "item_name": "Sadaryx",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 375,
+     "unit": "rpm"
+    }
+   }
+  },
+  "skarnov-raider-camo-rifle": {
+   "craft_time_seconds": 150,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.04,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "sadaryx",
+     "item_name": "Sadaryx",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 375,
+     "unit": "rpm"
+    }
+   }
+  },
+  "skarnov-relay-rifle": {
+   "craft_time_seconds": 150,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.04,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "sadaryx",
+     "item_name": "Sadaryx",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 375,
+     "unit": "rpm"
+    }
+   }
+  },
+  "skarnov-sparkplug-rifle": {
+   "craft_time_seconds": 150,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.04,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "sadaryx",
+     "item_name": "Sadaryx",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 375,
+     "unit": "rpm"
+    }
+   }
+  },
+  "skarnov-rifle": {
+   "craft_time_seconds": 150,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.04,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "dolivine",
+     "item_name": "Dolivine",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 375,
+     "unit": "rpm"
+    }
+   }
+  },
+  "skarnov-rifle-battery-30-cap": {
+   "craft_time_seconds": 10,
+   "slots": [
+    {
+     "slot": "MAGAZINE",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "CHARGE CHAMBER",
+     "item_id": "gold",
+     "item_name": "Gold",
+     "quantity": 0.01,
+     "min_quality": null,
+     "effects": []
     }
    ],
    "base_stats": {}
@@ -93128,7 +96512,16 @@
      ]
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
   },
   "stirling-exploration-helmet": {
    "craft_time_seconds": 90,
@@ -93269,6 +96662,72 @@
      "unit": "°C"
     }
    }
+  },
+  "stoic-suppressor1": {
+   "craft_time_seconds": 30,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "iron",
+     "item_name": "Iron",
+     "quantity": 0.037,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "BARREL",
+     "item_id": "tungsten",
+     "item_name": "Tungsten",
+     "quantity": 0.012,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
+  "stoic-suppressor2": {
+   "craft_time_seconds": 45,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "iron",
+     "item_name": "Iron",
+     "quantity": 0.056,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "BARREL",
+     "item_id": "tungsten",
+     "item_name": "Tungsten",
+     "quantity": 0.018,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
+  "stoic-suppressor3": {
+   "craft_time_seconds": 60,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "iron",
+     "item_name": "Iron",
+     "quantity": 0.065,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "BARREL",
+     "item_id": "tungsten",
+     "item_name": "Tungsten",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
   },
   "stop": {
    "craft_time_seconds": 600,
@@ -93781,7 +97240,16 @@
      ]
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
   },
   "strata-backpack-levski-edition": {
    "craft_time_seconds": 90,
@@ -93826,7 +97294,16 @@
      ]
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
   },
   "strata-core": {
    "craft_time_seconds": 200,
@@ -94253,11 +97730,11 @@
    ],
    "base_stats": {
     "Min Temp": {
-     "value": -63,
+     "value": -50,
      "unit": "°C"
     },
     "Max Temp": {
-     "value": 93,
+     "value": 80,
      "unit": "°C"
     }
    }
@@ -94315,11 +97792,11 @@
    ],
    "base_stats": {
     "Min Temp": {
-     "value": -63,
+     "value": -50,
      "unit": "°C"
     },
     "Max Temp": {
-     "value": 93,
+     "value": 80,
      "unit": "°C"
     }
    }
@@ -94377,11 +97854,11 @@
    ],
    "base_stats": {
     "Min Temp": {
-     "value": -63,
+     "value": -50,
      "unit": "°C"
     },
     "Max Temp": {
-     "value": 93,
+     "value": 80,
      "unit": "°C"
     }
    }
@@ -94439,11 +97916,11 @@
    ],
    "base_stats": {
     "Min Temp": {
-     "value": -63,
+     "value": -50,
      "unit": "°C"
     },
     "Max Temp": {
-     "value": 93,
+     "value": 80,
      "unit": "°C"
     }
    }
@@ -94501,11 +97978,11 @@
    ],
    "base_stats": {
     "Min Temp": {
-     "value": -63,
+     "value": -50,
      "unit": "°C"
     },
     "Max Temp": {
-     "value": 93,
+     "value": 80,
      "unit": "°C"
     }
    }
@@ -94563,11 +98040,11 @@
    ],
    "base_stats": {
     "Min Temp": {
-     "value": -63,
+     "value": -50,
      "unit": "°C"
     },
     "Max Temp": {
-     "value": 93,
+     "value": 80,
      "unit": "°C"
     }
    }
@@ -94625,11 +98102,11 @@
    ],
    "base_stats": {
     "Min Temp": {
-     "value": -63,
+     "value": -50,
      "unit": "°C"
     },
     "Max Temp": {
-     "value": 93,
+     "value": 80,
      "unit": "°C"
     }
    }
@@ -94687,11 +98164,11 @@
    ],
    "base_stats": {
     "Min Temp": {
-     "value": -63,
+     "value": -50,
      "unit": "°C"
     },
     "Max Temp": {
-     "value": 93,
+     "value": 80,
      "unit": "°C"
     }
    }
@@ -94749,11 +98226,11 @@
    ],
    "base_stats": {
     "Min Temp": {
-     "value": -63,
+     "value": -50,
      "unit": "°C"
     },
     "Max Temp": {
-     "value": 93,
+     "value": 80,
      "unit": "°C"
     }
    }
@@ -94811,11 +98288,11 @@
    ],
    "base_stats": {
     "Min Temp": {
-     "value": -63,
+     "value": -50,
      "unit": "°C"
     },
     "Max Temp": {
-     "value": 93,
+     "value": 80,
      "unit": "°C"
     }
    }
@@ -97722,11 +101199,11 @@
    ],
    "base_stats": {
     "Min Temp": {
-     "value": -30,
+     "value": -70,
      "unit": "°C"
     },
     "Max Temp": {
-     "value": 60,
+     "value": 100,
      "unit": "°C"
     }
    }
@@ -97739,6 +101216,82 @@
      "item_id": "silicon",
      "item_name": "Silicon",
      "quantity": 0.06,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Max Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      },
+      {
+       "stat": "Min Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Min Temp": {
+     "value": -70,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 100,
+     "unit": "°C"
+    }
+   }
+  },
+  "tailwind-flight-suit-raider-camo": {
+   "craft_time_seconds": 90,
+   "slots": [
+    {
+     "slot": "SUIT UNDERLAY",
+     "item_id": "silicon",
+     "item_name": "Silicon",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Max Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      },
+      {
+       "stat": "Min Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Min Temp": {
+     "value": -70,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 100,
+     "unit": "°C"
+    }
+   }
+  },
+  "tailwind-helmet-raider-camo": {
+   "craft_time_seconds": 90,
+   "slots": [
+    {
+     "slot": "SUIT UNDERLAY",
+     "item_id": "silicon",
+     "item_name": "Silicon",
+     "quantity": 0.03,
      "min_quality": null,
      "effects": [
       {
@@ -98718,7 +102271,16 @@
      "effects": []
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
   },
   "testudo-backpack-combustion": {
    "craft_time_seconds": 90,
@@ -98732,7 +102294,16 @@
      "effects": []
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
   },
   "testudo-backpack-earthshake": {
    "craft_time_seconds": 90,
@@ -98746,7 +102317,16 @@
      "effects": []
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
   },
   "testudo-backpack-nightveil": {
    "craft_time_seconds": 90,
@@ -98760,7 +102340,16 @@
      "effects": []
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
   },
   "testudo-backpack-purgatory-camo": {
    "craft_time_seconds": 90,
@@ -98774,7 +102363,16 @@
      "effects": []
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
   },
   "testudo-backpack-turfwar": {
    "craft_time_seconds": 90,
@@ -98788,7 +102386,16 @@
      "effects": []
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -5,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 50,
+     "unit": "°C"
+    }
+   }
   },
   "testudo-core": {
    "craft_time_seconds": 210,
@@ -100852,6 +104459,72 @@
      "item_id": "agricium",
      "item_name": "Agricium",
      "quantity": 0.2,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
+  "touchstone-8x-monitor": {
+   "craft_time_seconds": 60,
+   "slots": [
+    {
+     "slot": "LENSES",
+     "item_id": "quartz",
+     "item_name": "Quartz",
+     "quantity": 0.17,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "CASING",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.15,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
+  "tracer-laser-pointer-green": {
+   "craft_time_seconds": 30,
+   "slots": [
+    {
+     "slot": "EMITTER",
+     "item_id": "quartz",
+     "item_name": "Quartz",
+     "quantity": 0.027,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.03,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
+  "tracer-laser-pointer-orange": {
+   "craft_time_seconds": 30,
+   "slots": [
+    {
+     "slot": "EMITTER",
+     "item_id": "quartz",
+     "item_name": "Quartz",
+     "quantity": 0.027,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.03,
      "min_quality": null,
      "effects": []
     }
@@ -104554,6 +108227,28 @@
    ],
    "base_stats": {}
   },
+  "ts-25-basara-2-5x-telescopic": {
+   "craft_time_seconds": 45,
+   "slots": [
+    {
+     "slot": "LENSES",
+     "item_id": "quartz",
+     "item_name": "Quartz",
+     "quantity": 0.13,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "CASING",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.12,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
   "tundra": {
    "craft_time_seconds": 540,
    "slots": [
@@ -105754,6 +109449,72 @@
    ],
    "base_stats": {}
   },
+  "veil-flash-hider1": {
+   "craft_time_seconds": 30,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "iron",
+     "item_name": "Iron",
+     "quantity": 0.025,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "BARREL",
+     "item_id": "tungsten",
+     "item_name": "Tungsten",
+     "quantity": 0.0078,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
+  "veil-flash-hider2": {
+   "craft_time_seconds": 45,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "iron",
+     "item_name": "Iron",
+     "quantity": 0.037,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "BARREL",
+     "item_id": "tungsten",
+     "item_name": "Tungsten",
+     "quantity": 0.012,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
+  "veil-flash-hider3": {
+   "craft_time_seconds": 60,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "iron",
+     "item_name": "Iron",
+     "quantity": 0.043,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "BARREL",
+     "item_id": "tungsten",
+     "item_name": "Tungsten",
+     "quantity": 0.014,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
+  },
   "vendetta-snow-camo-hmg": {
    "craft_time_seconds": 345,
    "slots": [
@@ -105950,6 +109711,60 @@
     }
    }
   },
+  "venture-arms-rust-society": {
+   "craft_time_seconds": 120,
+   "slots": [
+    {
+     "slot": "SEGMENT PANELING",
+     "item_id": "taranite",
+     "item_name": "Taranite",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Damage Mitigation",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.85,
+       "at_max": 1.15
+      }
+     ]
+    },
+    {
+     "slot": "INSULATIVE LINER",
+     "item_id": "aslarite",
+     "item_name": "Aslarite",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Max Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      },
+      {
+       "stat": "Min Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Min Temp": {
+     "value": -37,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 67,
+     "unit": "°C"
+    }
+   }
+  },
   "venture-core": {
    "craft_time_seconds": 120,
    "slots": [
@@ -106000,6 +109815,114 @@
     },
     "Max Temp": {
      "value": 68,
+     "unit": "°C"
+    }
+   }
+  },
+  "venture-core-rust-society": {
+   "craft_time_seconds": 120,
+   "slots": [
+    {
+     "slot": "SEGMENT PANELING",
+     "item_id": "taranite",
+     "item_name": "Taranite",
+     "quantity": 0.04,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Damage Mitigation",
+       "q_min": 500,
+       "q_max": 1000,
+       "at_min": 0.85,
+       "at_max": 1.15
+      }
+     ]
+    },
+    {
+     "slot": "INSULATIVE LINER",
+     "item_id": "aslarite",
+     "item_name": "Aslarite",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Max Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      },
+      {
+       "stat": "Min Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Min Temp": {
+     "value": -37,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 67,
+     "unit": "°C"
+    }
+   }
+  },
+  "venture-helmet-rust-society": {
+   "craft_time_seconds": 120,
+   "slots": [
+    {
+     "slot": "SEGMENT PANELING",
+     "item_id": "taranite",
+     "item_name": "Taranite",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Damage Mitigation",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.85,
+       "at_max": 1.15
+      }
+     ]
+    },
+    {
+     "slot": "INSULATIVE LINER",
+     "item_id": "aslarite",
+     "item_name": "Aslarite",
+     "quantity": 0.01,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Max Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      },
+      {
+       "stat": "Min Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Min Temp": {
+     "value": -37,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 67,
      "unit": "°C"
     }
    }
@@ -106112,6 +110035,98 @@
     }
    }
   },
+  "venture-legs-rust-society": {
+   "craft_time_seconds": 120,
+   "slots": [
+    {
+     "slot": "SEGMENT PANELING",
+     "item_id": "taranite",
+     "item_name": "Taranite",
+     "quantity": 0.03,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Damage Mitigation",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.15
+      }
+     ]
+    },
+    {
+     "slot": "INSULATIVE LINER",
+     "item_id": "aslarite",
+     "item_name": "Aslarite",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Max Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      },
+      {
+       "stat": "Min Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Min Temp": {
+     "value": -40,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 70,
+     "unit": "°C"
+    }
+   }
+  },
+  "venture-undersuit-rust-society": {
+   "craft_time_seconds": 90,
+   "slots": [
+    {
+     "slot": "SUIT UNDERLAY",
+     "item_id": "silicon",
+     "item_name": "Silicon",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Max Temp",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.8,
+       "at_max": 1.2
+      },
+      {
+       "stat": "Min Temp",
+       "q_min": 500,
+       "q_max": 1000,
+       "at_min": 1,
+       "at_max": 1.2
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Min Temp": {
+     "value": -30,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 60,
+     "unit": "°C"
+    }
+   }
+  },
   "venture-undersuit-base": {
    "craft_time_seconds": 90,
    "slots": [
@@ -106149,6 +110164,685 @@
      "unit": "°C"
     }
    }
+  },
+  "verdict-adder-camo-lmg": {
+   "craft_time_seconds": 240,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "hadanite",
+     "item_name": "Hadanite",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 600,
+     "unit": "rpm"
+    }
+   }
+  },
+  "verdict-barricade-lmg": {
+   "craft_time_seconds": 240,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "hadanite",
+     "item_name": "Hadanite",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 600,
+     "unit": "rpm"
+    }
+   }
+  },
+  "verdict-copse-camo-lmg": {
+   "craft_time_seconds": 240,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "hadanite",
+     "item_name": "Hadanite",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 600,
+     "unit": "rpm"
+    }
+   }
+  },
+  "verdict-derivation-lmg": {
+   "craft_time_seconds": 240,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "hadanite",
+     "item_name": "Hadanite",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 600,
+     "unit": "rpm"
+    }
+   }
+  },
+  "verdict-dire-camo-lmg": {
+   "craft_time_seconds": 240,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "hadanite",
+     "item_name": "Hadanite",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 600,
+     "unit": "rpm"
+    }
+   }
+  },
+  "verdict-memoir-lmg": {
+   "craft_time_seconds": 240,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "hadanite",
+     "item_name": "Hadanite",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 600,
+     "unit": "rpm"
+    }
+   }
+  },
+  "verdict-rancor-lmg": {
+   "craft_time_seconds": 240,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "hadanite",
+     "item_name": "Hadanite",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 600,
+     "unit": "rpm"
+    }
+   }
+  },
+  "verdict-urban-camo-lmg": {
+   "craft_time_seconds": 240,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "hadanite",
+     "item_name": "Hadanite",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 600,
+     "unit": "rpm"
+    }
+   }
+  },
+  "verdict-lmg": {
+   "craft_time_seconds": 240,
+   "slots": [
+    {
+     "slot": "FRAME",
+     "item_id": "corundum",
+     "item_name": "Corundum",
+     "quantity": 0.06,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Recoil Smoothness",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Handling",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      },
+      {
+       "stat": "Recoil Kick",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 1.4,
+       "at_max": 0.6
+      }
+     ]
+    },
+    {
+     "slot": "WIRING",
+     "item_id": "copper",
+     "item_name": "Copper",
+     "quantity": 0.02,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Fire Rate",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.88,
+       "at_max": 1.12
+      }
+     ]
+    },
+    {
+     "slot": "LENSES",
+     "item_id": "hadanite",
+     "item_name": "Hadanite",
+     "quantity": 1,
+     "min_quality": null,
+     "effects": [
+      {
+       "stat": "Impact Force",
+       "q_min": 0,
+       "q_max": 1000,
+       "at_min": 0.925,
+       "at_max": 1.075
+      }
+     ]
+    }
+   ],
+   "base_stats": {
+    "Fire Rate": {
+     "value": 600,
+     "unit": "rpm"
+    }
+   }
+  },
+  "verdict-lmg-battery-75-cap": {
+   "craft_time_seconds": 10,
+   "slots": [
+    {
+     "slot": "MAGAZINE",
+     "item_id": "hephaestanite",
+     "item_name": "Hephaestanite",
+     "quantity": 0.03,
+     "min_quality": null,
+     "effects": []
+    },
+    {
+     "slot": "INTERNAL ARRAY",
+     "item_id": "quartz",
+     "item_name": "Quartz",
+     "quantity": 0.03,
+     "min_quality": null,
+     "effects": []
+    }
+   ],
+   "base_stats": {}
   },
   "vesta": {
    "craft_time_seconds": 1620,
@@ -107392,7 +112086,16 @@
      "effects": []
     }
    ],
-   "base_stats": {}
+   "base_stats": {
+    "Min Temp": {
+     "value": -85,
+     "unit": "°C"
+    },
+    "Max Temp": {
+     "value": 115,
+     "unit": "°C"
+    }
+   }
   },
   "wayfare": {
    "craft_time_seconds": 660,
@@ -109727,1148 +114430,6 @@
     }
    ],
    "base_stats": {}
-  },
-  "skarnov-rifle-battery-30-cap": {
-   "craft_time_seconds": 10,
-   "slots": [
-    {
-     "slot": "MAGAZINE",
-     "item_id": "hephaestanite",
-     "item_name": "Hephaestanite",
-     "quantity": 0.02,
-     "min_quality": null,
-     "effects": []
-    },
-    {
-     "slot": "CHARGE CHAMBER",
-     "item_id": "gold",
-     "item_name": "Gold",
-     "quantity": 0.01,
-     "min_quality": null,
-     "effects": []
-    }
-   ],
-   "base_stats": {}
-  },
-  "monde-helmet-hemlock-camo": {
-   "craft_time_seconds": 270,
-   "slots": [
-    {
-     "slot": "ARMOURED CARAPACE",
-     "item_id": "ouratite",
-     "item_name": "Ouratite",
-     "quantity": 0.03,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Damage Mitigation",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.9,
-       "at_max": 1.1
-      }
-     ]
-    },
-    {
-     "slot": "INSULATIVE LINER",
-     "item_id": "aslarite",
-     "item_name": "Aslarite",
-     "quantity": 0.01,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Min Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      },
-      {
-       "stat": "Max Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      }
-     ]
-    },
-    {
-     "slot": "SUPPORT STRUCTURE",
-     "item_id": "savrilium",
-     "item_name": "Savrilium",
-     "quantity": 0.03,
-     "min_quality": null,
-     "effects": []
-    }
-   ],
-   "base_stats": {
-    "Min Temp": {
-     "value": -70,
-     "unit": "°C"
-    },
-    "Max Temp": {
-     "value": 100,
-     "unit": "°C"
-    }
-   }
-  },
-  "palatino-backpack-raider-camo": {
-   "craft_time_seconds": 105,
-   "slots": [
-    {
-     "slot": "FRAME",
-     "item_id": "ouratite",
-     "item_name": "Ouratite",
-     "quantity": 0.06,
-     "min_quality": null,
-     "effects": []
-    }
-   ],
-   "base_stats": {}
-  },
-  "corbel-arms-raider-camo": {
-   "craft_time_seconds": 90,
-   "slots": [
-    {
-     "slot": "CASING",
-     "item_id": "laranite",
-     "item_name": "Laranite",
-     "quantity": 0.06,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Damage Mitigation",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.9,
-       "at_max": 1.1
-      }
-     ]
-    },
-    {
-     "slot": "INSULATIVE LINER",
-     "item_id": "aslarite",
-     "item_name": "Aslarite",
-     "quantity": 0.02,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Max Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      },
-      {
-       "stat": "Min Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      }
-     ]
-    },
-    {
-     "slot": "CASING WEAVE",
-     "item_id": "titanium",
-     "item_name": "Titanium",
-     "quantity": 0.06,
-     "min_quality": null,
-     "effects": []
-    }
-   ],
-   "base_stats": {
-    "Min Temp": {
-     "value": -70,
-     "unit": "°C"
-    },
-    "Max Temp": {
-     "value": 100,
-     "unit": "°C"
-    }
-   }
-  },
-  "corbel-core-raider-camo": {
-   "craft_time_seconds": 90,
-   "slots": [
-    {
-     "slot": "CASING",
-     "item_id": "laranite",
-     "item_name": "Laranite",
-     "quantity": 0.07,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Damage Mitigation",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.85,
-       "at_max": 1.1
-      }
-     ]
-    },
-    {
-     "slot": "INSULATIVE LINER",
-     "item_id": "aslarite",
-     "item_name": "Aslarite",
-     "quantity": 0.02,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Max Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      },
-      {
-       "stat": "Min Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      }
-     ]
-    },
-    {
-     "slot": "CASING WEAVE",
-     "item_id": "titanium",
-     "item_name": "Titanium",
-     "quantity": 0.07,
-     "min_quality": 500,
-     "effects": []
-    }
-   ],
-   "base_stats": {
-    "Min Temp": {
-     "value": -70,
-     "unit": "°C"
-    },
-    "Max Temp": {
-     "value": 100,
-     "unit": "°C"
-    }
-   }
-  },
-  "corbel-helmet-raider-camo": {
-   "craft_time_seconds": 90,
-   "slots": [
-    {
-     "slot": "CASING",
-     "item_id": "laranite",
-     "item_name": "Laranite",
-     "quantity": 0.05,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Damage Mitigation",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.9,
-       "at_max": 1.1
-      }
-     ]
-    },
-    {
-     "slot": "INSULATIVE LINER",
-     "item_id": "aslarite",
-     "item_name": "Aslarite",
-     "quantity": 0.01,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Max Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      },
-      {
-       "stat": "Min Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      }
-     ]
-    },
-    {
-     "slot": "CASING WEAVE",
-     "item_id": "titanium",
-     "item_name": "Titanium",
-     "quantity": 0.05,
-     "min_quality": null,
-     "effects": []
-    }
-   ],
-   "base_stats": {
-    "Min Temp": {
-     "value": -70,
-     "unit": "°C"
-    },
-    "Max Temp": {
-     "value": 100,
-     "unit": "°C"
-    }
-   }
-  },
-  "corbel-legs-raider-camo": {
-   "craft_time_seconds": 90,
-   "slots": [
-    {
-     "slot": "CASING",
-     "item_id": "laranite",
-     "item_name": "Laranite",
-     "quantity": 0.06,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Damage Mitigation",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.9,
-       "at_max": 1.1
-      }
-     ]
-    },
-    {
-     "slot": "INSULATIVE LINER",
-     "item_id": "aslarite",
-     "item_name": "Aslarite",
-     "quantity": 0.02,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Max Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      },
-      {
-       "stat": "Min Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      }
-     ]
-    },
-    {
-     "slot": "CASING WEAVE",
-     "item_id": "titanium",
-     "item_name": "Titanium",
-     "quantity": 0.06,
-     "min_quality": null,
-     "effects": []
-    }
-   ],
-   "base_stats": {
-    "Min Temp": {
-     "value": -70,
-     "unit": "°C"
-    },
-    "Max Temp": {
-     "value": 100,
-     "unit": "°C"
-    }
-   }
-  },
-  "palatino-arms-raider-camo": {
-   "craft_time_seconds": 270,
-   "slots": [
-    {
-     "slot": "CASING",
-     "item_id": "laranite",
-     "item_name": "Laranite",
-     "quantity": 0.06,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Damage Mitigation",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.9,
-       "at_max": 1.1
-      }
-     ]
-    },
-    {
-     "slot": "INSULATIVE LINER",
-     "item_id": "aslarite",
-     "item_name": "Aslarite",
-     "quantity": 0.02,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Max Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      },
-      {
-       "stat": "Min Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      }
-     ]
-    },
-    {
-     "slot": "CASING WEAVE",
-     "item_id": "savrilium",
-     "item_name": "Savrilium",
-     "quantity": 0.06,
-     "min_quality": null,
-     "effects": []
-    }
-   ],
-   "base_stats": {
-    "Min Temp": {
-     "value": -70,
-     "unit": "°C"
-    },
-    "Max Temp": {
-     "value": 100,
-     "unit": "°C"
-    }
-   }
-  },
-  "palatino-core-raider-camo": {
-   "craft_time_seconds": 270,
-   "slots": [
-    {
-     "slot": "CASING",
-     "item_id": "laranite",
-     "item_name": "Laranite",
-     "quantity": 0.07,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Damage Mitigation",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.9,
-       "at_max": 1.1
-      }
-     ]
-    },
-    {
-     "slot": "INSULATIVE LINER",
-     "item_id": "aslarite",
-     "item_name": "Aslarite",
-     "quantity": 0.02,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Max Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      },
-      {
-       "stat": "Min Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      }
-     ]
-    },
-    {
-     "slot": "CASING WEAVE",
-     "item_id": "savrilium",
-     "item_name": "Savrilium",
-     "quantity": 0.07,
-     "min_quality": null,
-     "effects": []
-    }
-   ],
-   "base_stats": {
-    "Min Temp": {
-     "value": -70,
-     "unit": "°C"
-    },
-    "Max Temp": {
-     "value": 100,
-     "unit": "°C"
-    }
-   }
-  },
-  "palatino-helmet-raider-camo": {
-   "craft_time_seconds": 270,
-   "slots": [
-    {
-     "slot": "CASING",
-     "item_id": "laranite",
-     "item_name": "Laranite",
-     "quantity": 0.05,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Damage Mitigation",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.9,
-       "at_max": 1.1
-      }
-     ]
-    },
-    {
-     "slot": "INSULATIVE LINER",
-     "item_id": "aslarite",
-     "item_name": "Aslarite",
-     "quantity": 0.01,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Max Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      },
-      {
-       "stat": "Min Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      }
-     ]
-    },
-    {
-     "slot": "CASING WEAVE",
-     "item_id": "savrilium",
-     "item_name": "Savrilium",
-     "quantity": 0.05,
-     "min_quality": null,
-     "effects": []
-    }
-   ],
-   "base_stats": {
-    "Min Temp": {
-     "value": -70,
-     "unit": "°C"
-    },
-    "Max Temp": {
-     "value": 100,
-     "unit": "°C"
-    }
-   }
-  },
-  "palatino-legs-raider-camo": {
-   "craft_time_seconds": 270,
-   "slots": [
-    {
-     "slot": "CASING",
-     "item_id": "laranite",
-     "item_name": "Laranite",
-     "quantity": 0.06,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Damage Mitigation",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.9,
-       "at_max": 1.1
-      }
-     ]
-    },
-    {
-     "slot": "INSULATIVE LINER",
-     "item_id": "aslarite",
-     "item_name": "Aslarite",
-     "quantity": 0.02,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Max Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      },
-      {
-       "stat": "Min Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      }
-     ]
-    },
-    {
-     "slot": "CASING WEAVE",
-     "item_id": "savrilium",
-     "item_name": "Savrilium",
-     "quantity": 0.06,
-     "min_quality": null,
-     "effects": []
-    }
-   ],
-   "base_stats": {
-    "Min Temp": {
-     "value": -70,
-     "unit": "°C"
-    },
-    "Max Temp": {
-     "value": 100,
-     "unit": "°C"
-    }
-   }
-  },
-  "tailwind-flight-suit-raider-camo": {
-   "craft_time_seconds": 90,
-   "slots": [
-    {
-     "slot": "SUIT UNDERLAY",
-     "item_id": "silicon",
-     "item_name": "Silicon",
-     "quantity": 0.06,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Max Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      },
-      {
-       "stat": "Min Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      }
-     ]
-    }
-   ],
-   "base_stats": {
-    "Min Temp": {
-     "value": -30,
-     "unit": "°C"
-    },
-    "Max Temp": {
-     "value": 60,
-     "unit": "°C"
-    }
-   }
-  },
-  "tailwind-helmet-raider-camo": {
-   "craft_time_seconds": 90,
-   "slots": [
-    {
-     "slot": "SUIT UNDERLAY",
-     "item_id": "silicon",
-     "item_name": "Silicon",
-     "quantity": 0.03,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Max Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      },
-      {
-       "stat": "Min Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      }
-     ]
-    }
-   ],
-   "base_stats": {
-    "Min Temp": {
-     "value": -30,
-     "unit": "°C"
-    },
-    "Max Temp": {
-     "value": 60,
-     "unit": "°C"
-    }
-   }
-  },
-  "neutrino-racing-flight-suit-mirai": {
-   "craft_time_seconds": 90,
-   "slots": [
-    {
-     "slot": "SUIT UNDERLAY",
-     "item_id": "silicon",
-     "item_name": "Silicon",
-     "quantity": 0.06,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Max Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      },
-      {
-       "stat": "Min Temp",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2
-      }
-     ]
-    }
-   ],
-   "base_stats": {
-    "Min Temp": {
-     "value": -30,
-     "unit": "°C"
-    },
-    "Max Temp": {
-     "value": 60,
-     "unit": "°C"
-    }
-   }
-  },
-  "skarnov-raider-camo-rifle": {
-   "craft_time_seconds": 150,
-   "slots": [
-    {
-     "slot": "FRAME",
-     "item_id": "corundum",
-     "item_name": "Corundum",
-     "quantity": 0.04,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Recoil Smoothness",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 1.4,
-       "at_max": 0.6
-      },
-      {
-       "stat": "Recoil Handling",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 1.4,
-       "at_max": 0.6
-      },
-      {
-       "stat": "Recoil Kick",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 1.4,
-       "at_max": 0.6
-      }
-     ]
-    },
-    {
-     "slot": "WIRING:",
-     "item_id": "copper",
-     "item_name": "Copper",
-     "quantity": 0.02,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Fire Rate",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.88,
-       "at_max": 1.12
-      }
-     ]
-    },
-    {
-     "slot": "LENSES",
-     "item_id": "sadaryx",
-     "item_name": "Sadaryx",
-     "quantity": 1,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Impact Force",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.925,
-       "at_max": 1.075
-      }
-     ]
-    }
-   ],
-   "base_stats": {
-    "Fire Rate": {
-     "value": 375,
-     "unit": "rpm"
-    }
-   }
-  },
-  "metamaterial-test-146": {
-   "craft_time_seconds": 70,
-   "slots": [
-    {
-     "slot": "SUBSTRATE",
-     "item_id": "titanium",
-     "item_name": "Titanium",
-     "quantity": 2,
-     "min_quality": 900,
-     "effects": []
-    },
-    {
-     "slot": "LATTICE",
-     "item_id": "riccite",
-     "item_name": "Riccite",
-     "quantity": 2,
-     "min_quality": 800,
-     "effects": []
-    },
-    {
-     "slot": "FILAMENT COATING",
-     "item_id": "yormandi_eye",
-     "item_name": "Yormandi Eye",
-     "quantity": 4,
-     "min_quality": null,
-     "effects": []
-    }
-   ],
-   "base_stats": {}
-  },
-  "probe": {
-   "craft_time_seconds": 10,
-   "slots": [
-    {
-     "slot": "FRAME",
-     "item_id": "aluminum",
-     "item_name": "Aluminum",
-     "quantity": 0.2,
-     "min_quality": null,
-     "effects": []
-    },
-    {
-     "slot": "ELECTRONICS",
-     "item_id": "silicon",
-     "item_name": "Silicon",
-     "quantity": 0.2,
-     "min_quality": null,
-     "effects": []
-    }
-   ],
-   "base_stats": {}
-  },
-  "th-01-propulsor": {
-   "craft_time_seconds": 10,
-   "slots": [
-    {
-     "slot": "FRAME",
-     "item_id": "aluminum",
-     "item_name": "Aluminum",
-     "quantity": 0.05,
-     "min_quality": 600,
-     "effects": []
-    }
-   ],
-   "base_stats": {}
-  },
-  "metamaterial-test-152": {
-   "craft_time_seconds": 10,
-   "slots": [
-    {
-     "slot": "CASE",
-     "item_id": "stileron",
-     "item_name": "Stileron",
-     "quantity": 0.5,
-     "min_quality": 700,
-     "effects": []
-    },
-    {
-     "slot": "SUPPORT STRUCUTRE",
-     "item_id": "ouratite",
-     "item_name": "Ouratite",
-     "quantity": 0.3,
-     "min_quality": 800,
-     "effects": []
-    }
-   ],
-   "base_stats": {}
-  },
-  "deterrent": {
-   "craft_time_seconds": 90,
-   "slots": [
-    {
-     "slot": "SHELL",
-     "item_id": "riccite",
-     "item_name": "Riccite",
-     "quantity": 3.5,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Integrity",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.8,
-       "at_max": 1.2,
-       "ranges": [
-        {
-         "q_min": 0,
-         "q_max": 500,
-         "at_min": 0.8,
-         "at_max": 1
-        },
-        {
-         "q_min": 501,
-         "q_max": 1000,
-         "at_min": 1,
-         "at_max": 1.2
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "slot": "FIELD ARRAY",
-     "item_id": "riccite",
-     "item_name": "Riccite",
-     "quantity": 5.7,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Max. Shield Strength",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.9,
-       "at_max": 1.1,
-       "ranges": [
-        {
-         "q_min": 0,
-         "q_max": 500,
-         "at_min": 0.9,
-         "at_max": 1
-        },
-        {
-         "q_min": 501,
-         "q_max": 1000,
-         "at_min": 1,
-         "at_max": 1.1
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "slot": "FREQUENCY CONTROLLER",
-     "item_id": "beradom",
-     "item_name": "Beradom",
-     "quantity": 495,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Max. Shield Strength",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.9,
-       "at_max": 1.1,
-       "ranges": [
-        {
-         "q_min": 0,
-         "q_max": 500,
-         "at_min": 0.9,
-         "at_max": 1
-        },
-        {
-         "q_min": 501,
-         "q_max": 1000,
-         "at_min": 1,
-         "at_max": 1.1
-        }
-       ]
-      }
-     ]
-    }
-   ],
-   "base_stats": {}
-  },
-  "m3a-cannon-raider-camo": {
-   "craft_time_seconds": 540,
-   "slots": [
-    {
-     "slot": "FRAME",
-     "item_id": "agricium",
-     "item_name": "Agricium",
-     "quantity": 0.36,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Integrity",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.9,
-       "at_max": 1.1
-      }
-     ]
-    },
-    {
-     "slot": "EMITTER",
-     "item_id": "hadanite",
-     "item_name": "Hadanite",
-     "quantity": 7,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Impact Force",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.95,
-       "at_max": 1.05
-      }
-     ]
-    },
-    {
-     "slot": "APERTURE IRIS",
-     "item_id": "dolivine",
-     "item_name": "Dolivine",
-     "quantity": 7,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Impact Force",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.95,
-       "at_max": 1.05
-      }
-     ]
-    }
-   ],
-   "base_stats": {
-    "Fire Rate": {
-     "value": 100,
-     "unit": "rpm"
-    }
-   }
-  },
-  "m4a-cannon-raider-camo": {
-   "craft_time_seconds": 960,
-   "slots": [
-    {
-     "slot": "FRAME",
-     "item_id": "agricium",
-     "item_name": "Agricium",
-     "quantity": 0.64,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Integrity",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.9,
-       "at_max": 1.1
-      }
-     ]
-    },
-    {
-     "slot": "EMITTER",
-     "item_id": "hadanite",
-     "item_name": "Hadanite",
-     "quantity": 13,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Impact Force",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.95,
-       "at_max": 1.05
-      }
-     ]
-    },
-    {
-     "slot": "APERTURE IRIS",
-     "item_id": "dolivine",
-     "item_name": "Dolivine",
-     "quantity": 13,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Impact Force",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.95,
-       "at_max": 1.05
-      }
-     ]
-    }
-   ],
-   "base_stats": {
-    "Fire Rate": {
-     "value": 100,
-     "unit": "rpm"
-    }
-   }
-  },
-  "m5a-cannon-raider-camo": {
-   "craft_time_seconds": 1680,
-   "slots": [
-    {
-     "slot": "FRAME",
-     "item_id": "agricium",
-     "item_name": "Agricium",
-     "quantity": 1.16,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Integrity",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.9,
-       "at_max": 1.1
-      }
-     ]
-    },
-    {
-     "slot": "EMITTER",
-     "item_id": "hadanite",
-     "item_name": "Hadanite",
-     "quantity": 23,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Impact Force",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.95,
-       "at_max": 1.05
-      }
-     ]
-    },
-    {
-     "slot": "APERTURE IRIS",
-     "item_id": "dolivine",
-     "item_name": "Dolivine",
-     "quantity": 23,
-     "min_quality": null,
-     "effects": [
-      {
-       "stat": "Impact Force",
-       "q_min": 0,
-       "q_max": 1000,
-       "at_min": 0.95,
-       "at_max": 1.05
-      }
-     ]
-    }
-   ],
-   "base_stats": {
-    "Fire Rate": {
-     "value": 100,
-     "unit": "rpm"
-    }
-   }
   }
  }
 }

@@ -1,6 +1,6 @@
 {
   "patch_version": "4.10.3",
-  "published_at": "2026-11-14T18:56:49Z",
+  "published_at": "2026-12-19T10:15:13Z",
   "sync_server_url": "https://rpi4.tailbafedc.ts.net",
   "files": {
     "materials.json": {
@@ -8,11 +8,11 @@
       "url": "materials.json"
     },
     "wikelo-contracts.json": {
-      "version": "4.10.2-r3",
+      "version": "4.10.3-r2",
       "url": "wikelo-contracts.json"
     },
     "crafting-blueprints.json": {
-      "version": "4.10.3-r1",
+      "version": "4.10.3-r3",
       "url": "crafting-blueprints.json"
     },
     "log-patterns.json": {
@@ -32,7 +32,7 @@
       "url": "item-names.json"
     },
     "starmap.json": {
-      "version": "4.10.2-r3",
+      "version": "4.10.3-r2",
       "url": "starmap.json"
     },
     "commodities.json": {
@@ -40,7 +40,7 @@
       "url": "commodities.json"
     },
     "item-catalog.json": {
-      "version": "4.10.3-r1",
+      "version": "4.10.3-r3",
       "url": "item-catalog.json"
     },
     "mining-locations.json": {
@@ -48,11 +48,11 @@
       "url": "mining-locations.json"
     },
     "mining-properties.json": {
-      "version": "4.10.2-r1",
+      "version": "4.10.3-r2",
       "url": "mining-properties.json"
     },
     "item-images.json": {
-      "version": "4.10.3-r2",
+      "version": "4.10.3-r4",
       "url": "item-images.json"
     },
     "item-sources.json": {
@@ -64,19 +64,19 @@
       "url": "refining-methods.json"
     },
     "mission-givers.json": {
-      "version": "4.10.3-r1",
+      "version": "4.10.3-r3",
       "url": "mission-givers.json"
     },
     "blueprint-quality.json": {
-      "version": "4.10.3-r1",
+      "version": "4.10.3-r3",
       "url": "blueprint-quality.json"
     },
     "blueprint-sources.json": {
-      "version": "4.10.3-r1",
+      "version": "4.10.3-r3",
       "url": "blueprint-sources.json"
     },
     "reputation-ladders.json": {
-      "version": "4.10.3-r1",
+      "version": "4.10.3-r3",
       "url": "reputation-ladders.json"
     },
     "ore-qualities.json": {
@@ -84,19 +84,19 @@
       "url": "ore-qualities.json"
     },
     "loot.json": {
-      "version": "4.10.3-r1",
+      "version": "4.10.3-r3",
       "url": "loot.json"
     },
     "mining-reference.json": {
-      "version": "4.10.3-r1",
+      "version": "4.10.3-r3",
       "url": "mining-reference.json"
     },
     "ships.json": {
-      "version": "4.10.3-r3",
+      "version": "4.10.3-r5",
       "url": "ships.json"
     },
     "ship-components.json": {
-      "version": "4.10.3-r5",
+      "version": "4.10.3-r7",
       "url": "ship-components.json"
     },
     "race-destinations.json": {

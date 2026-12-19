@@ -429,7 +429,7 @@
   {
    "scope": "BountyHunter_BountyHuntersGuild",
    "display": "Bounty Hunting",
-   "ceiling": 480001,
+   "ceiling": 128551,
    "initial": 0,
    "ranks": [
     {
@@ -448,42 +448,42 @@
     },
     {
      "name": "Probationary Guild Member",
-     "min": 1,
+     "min": 500,
      "shown": true,
      "drift": 0,
      "drift_hours": 0
     },
     {
      "name": "Junior Guild Member",
-     "min": 3000,
+     "min": 1050,
      "shown": true,
      "drift": 0,
      "drift_hours": 0
     },
     {
      "name": "Guild Member",
-     "min": 10000,
+     "min": 2100,
      "shown": true,
      "drift": 0,
      "drift_hours": 0
     },
     {
      "name": "Senior Guild Member",
-     "min": 40000,
+     "min": 17200,
      "shown": true,
      "drift": 0,
      "drift_hours": 0
     },
     {
      "name": "Veteran Guild Member",
-     "min": 200000,
+     "min": 53750,
      "shown": true,
      "drift": 0,
      "drift_hours": 0
     },
     {
      "name": "Guild Steward",
-     "min": 480000,
+     "min": 128550,
      "shown": true,
      "drift": 0,
      "drift_hours": 0
@@ -565,7 +565,7 @@
   {
    "scope": "Delivery_CitizensForPyro",
    "display": "Courier",
-   "ceiling": 367601,
+   "ceiling": 16601,
    "initial": 0,
    "ranks": [
     {
@@ -584,42 +584,42 @@
     },
     {
      "name": "Rookie",
-     "min": 50,
+     "min": 200,
      "shown": true,
      "drift": 0,
      "drift_hours": 24
     },
     {
      "name": "Junior",
-     "min": 250,
+     "min": 500,
      "shown": true,
      "drift": 0,
      "drift_hours": 24
     },
     {
      "name": "Member",
-     "min": 5250,
+     "min": 950,
      "shown": true,
      "drift": 0,
      "drift_hours": 24
     },
     {
      "name": "Experienced",
-     "min": 27750,
+     "min": 2650,
      "shown": true,
      "drift": 0,
      "drift_hours": 24
     },
     {
      "name": "Senior",
-     "min": 77750,
+     "min": 7400,
      "shown": true,
      "drift": 0,
      "drift_hours": 24
     },
     {
      "name": "Master",
-     "min": 237750,
+     "min": 16600,
      "shown": true,
      "drift": 0,
      "drift_hours": 24
@@ -629,7 +629,7 @@
   {
    "scope": "Delivery_RoughAndReady",
    "display": "Courier",
-   "ceiling": 367601,
+   "ceiling": 16601,
    "initial": 0,
    "ranks": [
     {
@@ -648,42 +648,42 @@
     },
     {
      "name": "Rookie",
-     "min": 50,
+     "min": 200,
      "shown": true,
      "drift": 0,
      "drift_hours": 24
     },
     {
      "name": "Junior",
-     "min": 250,
+     "min": 500,
      "shown": true,
      "drift": 0,
      "drift_hours": 24
     },
     {
      "name": "Member",
-     "min": 5250,
+     "min": 950,
      "shown": true,
      "drift": 0,
      "drift_hours": 24
     },
     {
      "name": "Experienced",
-     "min": 27750,
+     "min": 2650,
      "shown": true,
      "drift": 0,
      "drift_hours": 24
     },
     {
      "name": "Senior",
-     "min": 77750,
+     "min": 7400,
      "shown": true,
      "drift": 0,
      "drift_hours": 24
     },
     {
      "name": "Master",
-     "min": 237750,
+     "min": 16600,
      "shown": true,
      "drift": 0,
      "drift_hours": 24
@@ -736,11 +736,11 @@
   {
    "scope": "FactionReputation",
    "display": "Standing",
-   "ceiling": 95251,
+   "ceiling": 21151,
    "initial": 0,
    "ranks": [
     {
-     "name": "Neutral",
+     "name": "Applicant",
      "min": 0,
      "shown": true,
      "drift": 0,
@@ -748,42 +748,42 @@
     },
     {
      "name": "Jr. Contractor",
-     "min": 800,
+     "min": 350,
      "shown": true,
      "drift": 0,
      "drift_hours": 0
     },
     {
      "name": "Contractor",
-     "min": 2200,
+     "min": 750,
      "shown": true,
      "drift": 0,
      "drift_hours": 0
     },
     {
      "name": "Sr. Contractor",
-     "min": 5800,
+     "min": 1650,
      "shown": true,
      "drift": 0,
      "drift_hours": 0
     },
     {
      "name": "Veteran Contractor",
-     "min": 15000,
+     "min": 4800,
      "shown": true,
      "drift": 0,
      "drift_hours": 0
     },
     {
      "name": "Head Contractor",
-     "min": 38000,
+     "min": 10250,
      "shown": true,
      "drift": 0,
      "drift_hours": 0
     },
     {
      "name": "Elite Contractor",
-     "min": 95250,
+     "min": 21150,
      "shown": true,
      "drift": 0,
      "drift_hours": 0
@@ -936,6 +936,56 @@
    ]
   },
   {
+   "scope": "Guild",
+   "display": "Standing",
+   "ceiling": 5051,
+   "initial": 0,
+   "ranks": [
+    {
+     "name": "Applicant",
+     "min": 0,
+     "shown": true,
+     "drift": 0,
+     "drift_hours": 0
+    },
+    {
+     "name": "Jr. Contractor",
+     "min": 650,
+     "shown": true,
+     "drift": 0,
+     "drift_hours": 0
+    },
+    {
+     "name": "Contractor",
+     "min": 1550,
+     "shown": true,
+     "drift": 0,
+     "drift_hours": 0
+    },
+    {
+     "name": "Sr. Contractor",
+     "min": 2600,
+     "shown": true,
+     "drift": 0,
+     "drift_hours": 0
+    },
+    {
+     "name": "Veteran Contractor",
+     "min": 3750,
+     "shown": true,
+     "drift": 0,
+     "drift_hours": 0
+    },
+    {
+     "name": "Head Contractor",
+     "min": 5050,
+     "shown": true,
+     "drift": 0,
+     "drift_hours": 0
+    }
+   ]
+  },
+  {
    "scope": "HandyMan",
    "display": "Salvage",
    "ceiling": 1001,
@@ -996,7 +1046,7 @@
   {
    "scope": "Hauling",
    "display": "Hauling",
-   "ceiling": 367601,
+   "ceiling": 16601,
    "initial": 0,
    "ranks": [
     {
@@ -1015,42 +1065,42 @@
     },
     {
      "name": "Rookie",
-     "min": 50,
+     "min": 200,
      "shown": true,
      "drift": 0,
      "drift_hours": 24
     },
     {
      "name": "Junior",
-     "min": 250,
+     "min": 500,
      "shown": true,
      "drift": 0,
      "drift_hours": 24
     },
     {
      "name": "Member",
-     "min": 5250,
+     "min": 950,
      "shown": true,
      "drift": 0,
      "drift_hours": 24
     },
     {
      "name": "Experienced",
-     "min": 27750,
+     "min": 2650,
      "shown": true,
      "drift": 0,
      "drift_hours": 24
     },
     {
      "name": "Senior",
-     "min": 77750,
+     "min": 7400,
      "shown": true,
      "drift": 0,
      "drift_hours": 24
     },
     {
      "name": "Master",
-     "min": 237750,
+     "min": 16600,
      "shown": true,
      "drift": 0,
      "drift_hours": 24
