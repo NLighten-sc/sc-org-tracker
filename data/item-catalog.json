@@ -1,6 +1,6 @@
 {
- "_source": "Entity records; keys are lower-cased class names, micro_scu = volume in µSCU — Game2.dcb + global.ini (patch 4.10.3)",
- "game_version": "4.10.3",
+ "_source": "Entity records; keys are lower-cased class names, micro_scu = volume in µSCU — Game2.dcb + global.ini (patch 5.0.0)",
+ "game_version": "5.0.0",
  "items": {
   "3_seat_bench_constellation": {
    "name": "Seat",

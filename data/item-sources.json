@@ -1,6 +1,6 @@
 {
- "_source": "Contract rewards, loot tables and harvestable spawns — Game2.dcb + global.ini (patch 4.10.2)",
- "game_version": "4.10.2",
+ "_source": "Contract rewards, loot tables and harvestable spawns — Game2.dcb + global.ini (patch 5.0.0)",
+ "game_version": "5.0.0",
  "materials": {
   "bluemoon_fungus": {
    "missions": [],
@@ -190,10 +190,11 @@
    ],
    "wikelo": [],
    "enemies": [
-    "CQC",
     "Enemies",
-    "Grenadier",
     "Juggernaut",
+    "Lmg",
+    "Shotgun",
+    "Smg",
     "Sniper"
    ],
    "loot": [
@@ -286,123 +287,6 @@
    "loot": [
     "Special Scrip Merc"
    ],
-   "deposits": [],
-   "plants": [],
-   "creatures": [],
-   "spawns": [],
-   "crafted": []
-  },
-  "rcmbnt_pwl_1": {
-   "missions": [
-    "Jorrit Dossier: Project Hyperion (ASD Onyx Facility)"
-   ],
-   "wikelo": [],
-   "enemies": [],
-   "loot": [],
-   "deposits": [],
-   "plants": [],
-   "creatures": [],
-   "spawns": [],
-   "crafted": []
-  },
-  "rcmbnt_pwl_2": {
-   "missions": [
-    "Jorrit Dossier: Project Hyperion (ASD Onyx Facility)"
-   ],
-   "wikelo": [],
-   "enemies": [],
-   "loot": [],
-   "deposits": [],
-   "plants": [],
-   "creatures": [],
-   "spawns": [],
-   "crafted": []
-  },
-  "rcmbnt_pwl_3": {
-   "missions": [
-    "Jorrit Dossier: Project Hyperion (ASD Onyx Facility)"
-   ],
-   "wikelo": [],
-   "enemies": [],
-   "loot": [],
-   "deposits": [],
-   "plants": [],
-   "creatures": [],
-   "spawns": [],
-   "crafted": []
-  },
-  "rcmbnt_rgl_1": {
-   "missions": [
-    "Jorrit Dossier: Project Hyperion (ASD Onyx Facility)"
-   ],
-   "wikelo": [],
-   "enemies": [],
-   "loot": [],
-   "deposits": [],
-   "plants": [],
-   "creatures": [],
-   "spawns": [],
-   "crafted": []
-  },
-  "rcmbnt_rgl_2": {
-   "missions": [
-    "Jorrit Dossier: Project Hyperion (ASD Onyx Facility)"
-   ],
-   "wikelo": [],
-   "enemies": [],
-   "loot": [],
-   "deposits": [],
-   "plants": [],
-   "creatures": [],
-   "spawns": [],
-   "crafted": []
-  },
-  "rcmbnt_rgl_3": {
-   "missions": [
-    "Jorrit Dossier: Project Hyperion (ASD Onyx Facility)"
-   ],
-   "wikelo": [],
-   "enemies": [],
-   "loot": [],
-   "deposits": [],
-   "plants": [],
-   "creatures": [],
-   "spawns": [],
-   "crafted": []
-  },
-  "rcmbnt_xtl_1": {
-   "missions": [
-    "Jorrit Dossier: Project Hyperion (ASD Onyx Facility)"
-   ],
-   "wikelo": [],
-   "enemies": [],
-   "loot": [],
-   "deposits": [],
-   "plants": [],
-   "creatures": [],
-   "spawns": [],
-   "crafted": []
-  },
-  "rcmbnt_xtl_2": {
-   "missions": [
-    "Jorrit Dossier: Project Hyperion (ASD Onyx Facility)"
-   ],
-   "wikelo": [],
-   "enemies": [],
-   "loot": [],
-   "deposits": [],
-   "plants": [],
-   "creatures": [],
-   "spawns": [],
-   "crafted": []
-  },
-  "rcmbnt_xtl_3": {
-   "missions": [
-    "Jorrit Dossier: Project Hyperion (ASD Onyx Facility)"
-   ],
-   "wikelo": [],
-   "enemies": [],
-   "loot": [],
    "deposits": [],
    "plants": [],
    "creatures": [],
@@ -634,6 +518,123 @@
    "loot": [
     "Ruin Station contested zone (Pyro): treasure vault, behind the Crypt Keycard door"
    ],
+   "deposits": [],
+   "plants": [],
+   "creatures": [],
+   "spawns": [],
+   "crafted": []
+  },
+  "rcmbnt_pwl_1": {
+   "missions": [
+    "Jorrit Dossier: Project Hyperion (ASD Onyx Facility)"
+   ],
+   "wikelo": [],
+   "enemies": [],
+   "loot": [],
+   "deposits": [],
+   "plants": [],
+   "creatures": [],
+   "spawns": [],
+   "crafted": []
+  },
+  "rcmbnt_pwl_2": {
+   "missions": [
+    "Jorrit Dossier: Project Hyperion (ASD Onyx Facility)"
+   ],
+   "wikelo": [],
+   "enemies": [],
+   "loot": [],
+   "deposits": [],
+   "plants": [],
+   "creatures": [],
+   "spawns": [],
+   "crafted": []
+  },
+  "rcmbnt_pwl_3": {
+   "missions": [
+    "Jorrit Dossier: Project Hyperion (ASD Onyx Facility)"
+   ],
+   "wikelo": [],
+   "enemies": [],
+   "loot": [],
+   "deposits": [],
+   "plants": [],
+   "creatures": [],
+   "spawns": [],
+   "crafted": []
+  },
+  "rcmbnt_rgl_1": {
+   "missions": [
+    "Jorrit Dossier: Project Hyperion (ASD Onyx Facility)"
+   ],
+   "wikelo": [],
+   "enemies": [],
+   "loot": [],
+   "deposits": [],
+   "plants": [],
+   "creatures": [],
+   "spawns": [],
+   "crafted": []
+  },
+  "rcmbnt_rgl_2": {
+   "missions": [
+    "Jorrit Dossier: Project Hyperion (ASD Onyx Facility)"
+   ],
+   "wikelo": [],
+   "enemies": [],
+   "loot": [],
+   "deposits": [],
+   "plants": [],
+   "creatures": [],
+   "spawns": [],
+   "crafted": []
+  },
+  "rcmbnt_rgl_3": {
+   "missions": [
+    "Jorrit Dossier: Project Hyperion (ASD Onyx Facility)"
+   ],
+   "wikelo": [],
+   "enemies": [],
+   "loot": [],
+   "deposits": [],
+   "plants": [],
+   "creatures": [],
+   "spawns": [],
+   "crafted": []
+  },
+  "rcmbnt_xtl_1": {
+   "missions": [
+    "Jorrit Dossier: Project Hyperion (ASD Onyx Facility)"
+   ],
+   "wikelo": [],
+   "enemies": [],
+   "loot": [],
+   "deposits": [],
+   "plants": [],
+   "creatures": [],
+   "spawns": [],
+   "crafted": []
+  },
+  "rcmbnt_xtl_2": {
+   "missions": [
+    "Jorrit Dossier: Project Hyperion (ASD Onyx Facility)"
+   ],
+   "wikelo": [],
+   "enemies": [],
+   "loot": [],
+   "deposits": [],
+   "plants": [],
+   "creatures": [],
+   "spawns": [],
+   "crafted": []
+  },
+  "rcmbnt_xtl_3": {
+   "missions": [
+    "Jorrit Dossier: Project Hyperion (ASD Onyx Facility)"
+   ],
+   "wikelo": [],
+   "enemies": [],
+   "loot": [],
    "deposits": [],
    "plants": [],
    "creatures": [],
