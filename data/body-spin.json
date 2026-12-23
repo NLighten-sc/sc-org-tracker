@@ -1,0 +1,188 @@
+{
+  "data_version": "5.0-r1",
+  "_comment": "Each planet's or moon's spin offset in degrees, measured in game with /showlocation at a known place (MARKERS_PLAN.md §2). turn(t) = frac((t − 2020-01-01T00:00Z) / rot_h hours) × 360 + offset_deg; map longitude = longitude in the body's own frame − turn(t). Rotation hours, centres and turns come from starmap.json (the game files). A body missing here still gets markers, guiding and local times; only lining up with the game's places and map picture needs its offset.",
+  "offsets": {
+    "sm:2a8a3554-b2f2-489d-a50c-5adff46cbf1b": {
+      "name": "Nyx I",
+      "offset_deg": 117.36,
+      "measured": "2026-12-22",
+      "how": "7 readings at Martucci's Main Site and Covalex Complex U3QN17, 9 minutes apart, agree within 0.02°",
+      "measured_at": 1797979332006
+    },
+    "sm:551af60b-7727-4936-acc7-763d25d7a1de": {
+      "name": "Hurston",
+      "offset_deg": 117.339,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Broken Patch",
+      "measured_at": 1797979332006
+    },
+    "sm:f8f07f5b-1c0e-47c9-aa50-46963065bf18": {
+      "name": "Aberdeen",
+      "offset_deg": 289.203,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Barton Flats Aid Shelter",
+      "measured_at": 1797979332006
+    },
+    "sm:f3fa9d13-3fdc-41f3-b5e5-25f0b74c0728": {
+      "name": "Arial",
+      "offset_deg": 23.542,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Coven",
+      "measured_at": 1797979332006
+    },
+    "sm:11368ee6-a2de-4948-a9b0-608ce565f3e3": {
+      "name": "Ita",
+      "offset_deg": 233.974,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at HDMS-Ryder",
+      "measured_at": 1797979332006
+    },
+    "sm:6f22b292-38d6-4429-b504-99b39514a2f8": {
+      "name": "Magda",
+      "offset_deg": 206.995,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Gonzo",
+      "measured_at": 1797979332006
+    },
+    "sm:c15033ab-2eb3-4d6d-b882-0cb336e67ed8": {
+      "name": "Crusader",
+      "offset_deg": 242.399,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Cloudrest Retreat",
+      "measured_at": 1797979332006
+    },
+    "sm:b41a1bc9-5bca-489b-8273-de90f18ec60d": {
+      "name": "Cellin",
+      "offset_deg": 30.801,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Ashburn Channel Aid Shelter",
+      "measured_at": 1797979332006
+    },
+    "sm:e658b2b1-fae7-4945-89b8-b332f235d59b": {
+      "name": "Daymar",
+      "offset_deg": 117.31,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at ArcCorp Mining Area 141",
+      "measured_at": 1797979332006
+    },
+    "sm:ee63a520-43df-4e1c-8af7-8b8df06b3dd2": {
+      "name": "Yela",
+      "offset_deg": 358.906,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Aston Ridge Aid Shelter",
+      "measured_at": 1797979332006
+    },
+    "sm:35a9f8f5-8f80-4796-83db-7d7362baeb9a": {
+      "name": "ArcCorp",
+      "offset_deg": 179.009,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Area11",
+      "measured_at": 1797979332006
+    },
+    "sm:452de0e6-e31d-4e2c-b249-1c4244cb713b": {
+      "name": "Lyria",
+      "offset_deg": 175.406,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Shubin Mining Facility SAL-2",
+      "measured_at": 1797979332006
+    },
+    "sm:d6f1ccd9-fbfb-4086-9608-8466ef2c1c93": {
+      "name": "Wala",
+      "offset_deg": 24.798,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at ArcCorp Mining Area 045",
+      "measured_at": 1797979332006
+    },
+    "sm:5a529db7-1a4e-45b0-bdcb-a5a0c7a7fc57": {
+      "name": "microTech",
+      "offset_deg": 41.613,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Calhoun Pass Emergency Shelter",
+      "measured_at": 1797979332006
+    },
+    "sm:3304263b-f133-41f8-85e7-79693e5bb2de": {
+      "name": "Calliope",
+      "offset_deg": 204.196,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Rayari Anvik Research Outpost",
+      "measured_at": 1797979332006
+    },
+    "sm:2a21d86f-ebf0-4052-a134-c414c9998592": {
+      "name": "Clio",
+      "offset_deg": 15.359,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Rayari Cantwell Research Outpost",
+      "measured_at": 1797979332006
+    },
+    "sm:732dedf3-9530-4972-98ab-2fcae64669db": {
+      "name": "Euterpe",
+      "offset_deg": 162.252,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Adair's Retreat",
+      "measured_at": 1797979332006
+    },
+    "sm:bd473b11-e20d-415f-bac3-e9e8099582b2": {
+      "name": "Pyro I",
+      "offset_deg": 71.548,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Gray Gardens Depot",
+      "measured_at": 1797979332006
+    },
+    "sm:ee842006-2374-4fe9-939d-8f02ac8cd4f3": {
+      "name": "Monox",
+      "offset_deg": 264.247,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Arid Reach",
+      "measured_at": 1797979332006
+    },
+    "sm:59637d5a-c67a-47eb-96dc-b648298f0023": {
+      "name": "Bloom",
+      "offset_deg": 284.667,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Bueno Ravine",
+      "measured_at": 1797979332006
+    },
+    "sm:d8935d2e-1b10-4b50-b188-80e35dd0876a": {
+      "name": "Adir",
+      "offset_deg": 7.429,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Prophet's Peak",
+      "measured_at": 1797979332006
+    },
+    "sm:73733370-d920-4056-9326-8c1f8b5a8a04": {
+      "name": "Fairo",
+      "offset_deg": 79.942,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Feo Canyon Depot",
+      "measured_at": 1797979332006
+    },
+    "sm:88c11b95-0d17-4d48-ad6f-2bbaad4a472f": {
+      "name": "Ignis",
+      "offset_deg": 65.59,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Ashland",
+      "measured_at": 1797979332006
+    },
+    "sm:baccdeb5-1960-487e-beab-d7b51f1871d1": {
+      "name": "Vatra",
+      "offset_deg": 45.657,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Seer's Canyon",
+      "measured_at": 1797979332006
+    },
+    "sm:ac826dfb-7142-4a15-bcdd-8e15d337ad1f": {
+      "name": "Pyro IV",
+      "offset_deg": 288.265,
+      "measured": "2026-12-22",
+      "how": "mean of 3 /showlocation readings at Chawla's Beach, Fallow Field and a Derelict Outpost",
+      "measured_at": 1797979332006
+    },
+    "sm:8c462714-a82e-4d91-8d13-33b325a8efa5": {
+      "name": "Terminus",
+      "offset_deg": 211.834,
+      "measured": "2026-12-22",
+      "how": "survey run: /showlocation at Blackrock Exchange",
+      "measured_at": 1797979332006
+    }
+  }
+}

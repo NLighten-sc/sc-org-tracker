@@ -102,6 +102,10 @@
     "race-destinations.json": {
       "version": "4.10.3-r1",
       "url": "race-destinations.json"
+    },
+    "body-spin.json": {
+      "version": "5.0-r1",
+      "url": "body-spin.json"
     }
   }
 }
